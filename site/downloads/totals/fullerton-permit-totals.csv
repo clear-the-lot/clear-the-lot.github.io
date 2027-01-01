@@ -1,0 +1,24 @@
+city,section,measure,housing_type,value,unit,middle_half_low,middle_half_high,records,source,last_updated,status,period,caution
+Fullerton,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"City totals only. This file has no individual permits. NA means there is no figure, not zero."
+Fullerton,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"Prototype, not legal or financial advice. Check with the city before relying on a figure."
+Fullerton,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"Waits are medians of elapsed months, all sides included: they also hold the applicant's time, and cannot show who caused a wait. Homes still waiting are in no median, so waits read shorter than the truth."
+Fullerton,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,City portal and state report (APR) figures are separate rows and are never blended. The state report is used only where there is no city portal figure.
+Fullerton,homes,homes permitted,all,1944,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Fullerton,homes,homes permitted,Backyard units,605,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Fullerton,homes,homes permitted,Houses,87,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Fullerton,homes,homes permitted,Attached houses,50,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Fullerton,homes,homes permitted,2 to 4 units,44,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Fullerton,homes,homes permitted,5 or more units,1158,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Fullerton,wait,application,all,1.4,months,0.6,3.1,106,City portal,2026-12-13,shown,applications since 2023-01-01,Planning application to planning approval.
+Fullerton,wait,issued,all,7.7,months,5.2,12,386,City portal,2026-12-13,shown,applications since 2023-01-01,Permit application to building permit.
+Fullerton,wait,finalized,all,8.7,months,6.2,11.5,175,City portal,2026-12-13,shown,permits issued since 2023-01-01,Building permit to finished home. Mostly construction time.
+Fullerton,wait,still waiting,all,218,applications,NA,NA,NA,City portal,2026-12-13,shown,NA,"Open applications, in no median."
+Fullerton,wait by type,issued,Backyard units,6.5,months,4.9,9.7,269,City portal,2026-12-13,shown,applications since 2023-01-01,none
+Fullerton,wait by type,issued,Other new homes,11.2,months,8,14.9,117,City portal,2026-12-13,shown,applications since 2023-01-01,none
+Fullerton,backyard units,permits since 2021,all,1493,permits,NA,NA,NA,State report,2026-11-07,shown,since 2021,none
+Fullerton,backyard units,matched to an application,all,10,permits,NA,NA,NA,State report,2026-11-07,shown,since 2021,A missing match can come from how the city filed or from how we match.
+Fullerton,dates,dates checked,all,5173,dates,NA,NA,NA,State report,2026-11-07,shown,NA,none
+Fullerton,dates,dates after their report year,all,724,dates,NA,NA,NA,State report,2026-11-07,shown,NA,none
+Fullerton,city note,check this,all,NA,NA,NA,NA,NA,State report,2026-11-07,note,NA,"724 of 5,173 dates fall after the report year they are filed under. The error is in the state's published file. We cannot tell who introduced it."
+Fullerton,city note,how this city records it,all,NA,NA,NA,NA,NA,State report,2026-11-07,note,NA,"1,218 of 1,465 backyard-unit records with both dates show approval and permit on one day. The state tells cities with no separate approval step to report it that way."
+Fullerton,city note,what we are missing,all,NA,NA,NA,NA,NA,City portal,2026-12-13,note,NA,"We have applications from January 2023 on, so longer waits are missing."

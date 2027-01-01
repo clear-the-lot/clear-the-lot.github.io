@@ -1,0 +1,24 @@
+city,section,measure,housing_type,value,unit,middle_half_low,middle_half_high,records,source,last_updated,status,period,caution
+Santa Ana,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"City totals only. This file has no individual permits. NA means there is no figure, not zero."
+Santa Ana,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"Prototype, not legal or financial advice. Check with the city before relying on a figure."
+Santa Ana,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"Waits are medians of elapsed months, all sides included: they also hold the applicant's time, and cannot show who caused a wait. Homes still waiting are in no median, so waits read shorter than the truth."
+Santa Ana,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,City portal and state report (APR) figures are separate rows and are never blended. The state report is used only where there is no city portal figure.
+Santa Ana,homes,homes permitted,all,8562,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Santa Ana,homes,homes permitted,Backyard units,1121,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Santa Ana,homes,homes permitted,Houses,215,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Santa Ana,homes,homes permitted,Attached houses,197,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Santa Ana,homes,homes permitted,2 to 4 units,16,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Santa Ana,homes,homes permitted,5 or more units,7013,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Santa Ana,wait,application,all,5.9,months,4.7,9.7,68,State report,2026-11-07,shown,step finished 2023 to 2025,Planning application to planning approval.
+Santa Ana,wait,issued,all,5,months,3.4,8.3,277,City portal,2026-12-30,doubtful,applications since 2023-01-01,"Permit application to building permit. Doubtful: our file for this city stops on July 1, 2024."
+Santa Ana,wait,finalized,all,8.7,months,5.2,10.2,111,City portal,2026-12-30,doubtful,permits issued since 2023-01-01,"Building permit to finished home. Mostly construction time. Doubtful: our file for this city stops on July 1, 2024."
+Santa Ana,wait by type,issued,Backyard units,4.4,months,3.2,6.6,217,City portal,2026-12-30,shown,applications since 2023-01-01,none
+Santa Ana,wait by type,issued,Other new homes,8.3,months,8.3,8.3,60,City portal,2026-12-30,not compared,applications since 2023-01-01,"Not compared: few permits, one batch, or type unclear."
+Santa Ana,backyard units,permits since 2021,all,955,permits,NA,NA,NA,State report,2026-11-07,shown,since 2021,none
+Santa Ana,backyard units,matched to an application,all,801,permits,NA,NA,NA,State report,2026-11-07,shown,since 2021,A missing match can come from how the city filed or from how we match.
+Santa Ana,dates,dates checked,all,2835,dates,NA,NA,NA,State report,2026-11-07,shown,NA,none
+Santa Ana,dates,dates after their report year,all,2,dates,NA,NA,NA,State report,2026-11-07,shown,NA,none
+Santa Ana,city note,check this,all,NA,NA,NA,NA,NA,City portal,2026-12-30,note,NA,"106 homes were issued on one day, September 20, 2021. Count projects, not permits."
+Santa Ana,city note,check this,all,NA,NA,NA,NA,NA,City portal,2026-12-30,note,NA,"At least half of the 60 other homes waited 8.3 months, which looks like one batch. Not checked."
+Santa Ana,city note,what we are missing,all,NA,NA,NA,NA,NA,City portal,2026-12-30,note,NA,"The files cover permits issued January 2019 to July 1, 2024."
+Santa Ana,city note,what we are missing,all,NA,NA,NA,NA,NA,City portal,2026-12-30,note,NA,"The file holds only issued permits. Anything still waiting on July 1, 2024 is missing, so the wait reads short."

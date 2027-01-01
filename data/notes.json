@@ -1,0 +1,261 @@
+{
+ "checked": "2026-12-30",
+ "cities": {
+  "Aliso Viejo": [
+   {
+    "kind": "gap",
+    "source": "City portal",
+    "text": "We have applications from January 2023 on, so longer waits are missing."
+   }
+  ],
+  "Anaheim": [
+   {
+    "kind": "check",
+    "source": "City portal",
+    "text": "8 permits show an application date after the issue date."
+   },
+   {
+    "kind": "way",
+    "source": "State report",
+    "text": "All 1,856 backyard-unit records with both dates show approval and permit on one day. The state tells cities with no separate approval step to report it that way."
+   },
+   {
+    "kind": "gap",
+    "source": "City portal",
+    "text": "We have an application date for 514 of 1,098 permits."
+   },
+   {
+    "kind": "gap",
+    "source": "City portal",
+    "text": "The city uses one permit name for every home, so we cannot split its waits."
+   }
+  ],
+  "Brea": [
+   {
+    "kind": "check",
+    "source": "State report",
+    "text": "129 records share one finish date, January 1, 2019."
+   },
+   {
+    "kind": "gap",
+    "source": "City portal",
+    "text": "Issue dates come from the state report."
+   }
+  ],
+  "Costa Mesa": [
+   {
+    "kind": "way",
+    "source": "City portal",
+    "text": "The clock starts at a linked application record. Most backyard units are filed as new houses or remodels."
+   },
+   {
+    "kind": "gap",
+    "source": "City portal",
+    "text": "We know the wait for 124 of 238 issued permits."
+   }
+  ],
+  "Fullerton": [
+   {
+    "kind": "way",
+    "source": "State report",
+    "text": "1,218 of 1,465 backyard-unit records with both dates show approval and permit on one day. The state tells cities with no separate approval step to report it that way."
+   },
+   {
+    "kind": "gap",
+    "source": "City portal",
+    "text": "We have applications from January 2023 on, so longer waits are missing."
+   }
+  ],
+  "Garden Grove": [
+   {
+    "kind": "check",
+    "source": "City portal",
+    "text": "38 permits were applied for and issued on the same day. Causes not checked."
+   },
+   {
+    "kind": "check",
+    "source": "City portal",
+    "text": "For 58 of 89 multi-family and 35 of 51 SB 9 permits, the issue date is within 14 days of the start date. The reason is unknown. Without both groups the overall wait is 4.8 months."
+   },
+   {
+    "kind": "gap",
+    "source": "City portal",
+    "text": "We could only look up addresses listed in the state report, from 2023 on."
+   }
+  ],
+  "Huntington Beach": [
+   {
+    "kind": "gap",
+    "source": "City portal",
+    "text": "We only have permits that match the state report."
+   }
+  ],
+  "Irvine": [
+   {
+    "kind": "way",
+    "source": "City portal",
+    "text": "The clock starts at plan check, not at application."
+   },
+   {
+    "kind": "gap",
+    "source": "City portal",
+    "text": "We know the wait for 331 of 2,428 issued permits."
+   }
+  ],
+  "La Habra": [
+   {
+    "kind": "gap",
+    "source": "City portal",
+    "text": "We have applications from January 2023 on, so longer waits are missing."
+   }
+  ],
+  "Laguna Beach": [
+   {
+    "kind": "check",
+    "source": "State report",
+    "text": "97 of 244 approvals carry the same date as the application. The city portal shows a wait of 2.8 months."
+   },
+   {
+    "kind": "gap",
+    "source": "City portal",
+    "text": "We have applications from January 2023 on, so longer waits are missing."
+   }
+  ],
+  "Laguna Hills": [
+   {
+    "kind": "gap",
+    "source": "City portal",
+    "text": "We have applications from January 2023 on, so longer waits are missing."
+   }
+  ],
+  "Laguna Niguel": [
+   {
+    "kind": "gap",
+    "source": "City portal",
+    "text": "We have applications from January 2023 on, so longer waits are missing."
+   }
+  ],
+  "Lake Forest": [
+   {
+    "kind": "gap",
+    "source": "City portal",
+    "text": "We have applications from January 2023 on, so longer waits are missing."
+   }
+  ],
+  "Mission Viejo": [
+   {
+    "kind": "gap",
+    "source": "City portal",
+    "text": "Its public records do not say which permits are homes."
+   }
+  ],
+  "Newport Beach": [
+   {
+    "kind": "check",
+    "source": "City portal",
+    "text": "58 permits were applied for and issued on the same day. 7 are \"permit only\". The rest are unexplained."
+   }
+  ],
+  "Orange": [
+   {
+    "kind": "check",
+    "source": "State report",
+    "text": "209 of 351 approvals carry the same date as the application. Reason not confirmed."
+   },
+   {
+    "kind": "check",
+    "source": "City portal",
+    "text": "23 houses were issued on one day, December 18, 2025, so houses are not compared."
+   },
+   {
+    "kind": "way",
+    "source": "City portal",
+    "text": "The state report and the city portal give different issue dates, and the result changes with the one you use."
+   },
+   {
+    "kind": "way",
+    "source": "City portal",
+    "text": "The city files most backyard units as new houses, so types here use the state's label."
+   }
+  ],
+  "San Clemente": [
+   {
+    "kind": "gap",
+    "source": "City portal",
+    "text": "We have applications from January 2023 on, so longer waits are missing."
+   }
+  ],
+  "San Juan Capistrano": [
+   {
+    "kind": "check",
+    "source": "State report",
+    "text": "Approval dates look like placeholders: January 1, 2020 on 15 of the 18 backyard units that have one."
+   }
+  ],
+  "Santa Ana": [
+   {
+    "kind": "check",
+    "source": "City portal",
+    "text": "106 homes were issued on one day, September 20, 2021. Count projects, not permits."
+   },
+   {
+    "kind": "check",
+    "source": "City portal",
+    "text": "At least half of the 60 other homes waited 8.3 months, which looks like one batch. Not checked."
+   },
+   {
+    "kind": "gap",
+    "source": "City portal",
+    "text": "The files cover permits issued January 2019 to July 1, 2024."
+   },
+   {
+    "kind": "gap",
+    "source": "City portal",
+    "text": "The file holds only issued permits. Anything still waiting on July 1, 2024 is missing, so the wait reads short."
+   }
+  ],
+  "Seal Beach": [
+   {
+    "kind": "gap",
+    "source": "City portal",
+    "text": "We have applications from January 2023 on, so longer waits are missing."
+   }
+  ],
+  "Tustin": [
+   {
+    "kind": "check",
+    "source": "State report",
+    "text": "Approval to permit is 0.6 months here and 5.6 in the city portal."
+   },
+   {
+    "kind": "gap",
+    "source": "City portal",
+    "text": "We have applications from January 2023 on, and backyard units only from the state report."
+   }
+  ],
+  "Westminster": [
+   {
+    "kind": "gap",
+    "source": "City portal",
+    "text": "We have applications from January 2023 on, so longer waits are missing."
+   }
+  ],
+  "Yorba Linda": [
+   {
+    "kind": "check",
+    "source": "State report",
+    "text": "105 of 212 approvals carry the same date as the application. Reason not confirmed."
+   },
+   {
+    "kind": "gap",
+    "source": "City portal",
+    "text": "We have applications from January 2023 on, and backyard units only from the state report."
+   },
+   {
+    "kind": "gap",
+    "source": "City portal",
+    "text": "The city uses one permit name for every home, so we cannot split its waits."
+   }
+  ]
+ }
+}

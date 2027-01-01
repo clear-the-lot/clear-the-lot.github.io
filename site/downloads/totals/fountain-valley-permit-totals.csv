@@ -1,0 +1,17 @@
+city,section,measure,housing_type,value,unit,middle_half_low,middle_half_high,records,source,last_updated,status,period,caution
+Fountain Valley,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"City totals only. This file has no individual permits. NA means there is no figure, not zero."
+Fountain Valley,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"Prototype, not legal or financial advice. Check with the city before relying on a figure."
+Fountain Valley,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"Waits are medians of elapsed months, all sides included: they also hold the applicant's time, and cannot show who caused a wait. Homes still waiting are in no median, so waits read shorter than the truth."
+Fountain Valley,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,City portal and state report (APR) figures are separate rows and are never blended. The state report is used only where there is no city portal figure.
+Fountain Valley,homes,homes permitted,all,1041,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Fountain Valley,homes,homes permitted,Backyard units,416,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Fountain Valley,homes,homes permitted,Houses,160,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Fountain Valley,homes,homes permitted,5 or more units,465,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Fountain Valley,wait,application,all,NA,months,NA,NA,0,State report,2026-11-07,not shown,step finished 2023 to 2025,"Planning application to planning approval. City portal not collected yet, and too few usable state dates to show a wait."
+Fountain Valley,wait,issued,all,0,months,0,5.1,225,State report,2026-11-07,doubtful,step finished 2023 to 2025,Permit application to building permit. Doubtful: many records show both steps on one day or almost.
+Fountain Valley,wait,finalized,all,8.1,months,6.1,13.1,219,State report,2026-11-07,shown,step finished 2023 to 2025,Building permit to finished home. Mostly construction time.
+Fountain Valley,backyard units,permits since 2021,all,341,permits,NA,NA,NA,State report,2026-11-07,shown,since 2021,none
+Fountain Valley,backyard units,matched to an application,all,340,permits,NA,NA,NA,State report,2026-11-07,shown,since 2021,A missing match can come from how the city filed or from how we match.
+Fountain Valley,dates,dates checked,all,1029,dates,NA,NA,NA,State report,2026-11-07,shown,NA,none
+Fountain Valley,dates,dates after their report year,all,0,dates,NA,NA,NA,State report,2026-11-07,shown,NA,none
+Fountain Valley,city note,what we are missing,all,NA,NA,NA,NA,NA,City portal,NA,note,NA,We have not collected city portal records here yet.

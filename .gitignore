@@ -1,0 +1,10 @@
+# raw records never belong here. The site holds city totals and the state's approved columns only.
+*.csv
+!site/downloads/totals/*.csv
+!site/downloads/state-records/*.csv
+changes.md
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+.env.*

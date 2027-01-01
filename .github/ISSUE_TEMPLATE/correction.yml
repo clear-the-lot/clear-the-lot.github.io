@@ -1,0 +1,51 @@
+name: Correct a figure
+description: A wait, a count or a note on the site looks wrong.
+title: "Correction: [city]"
+labels: [correction]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. **This page is public.** Please leave out names, emails, phone numbers, street addresses, parcel numbers and permit numbers. To write privately, use the form linked at the bottom of the site.
+  - type: input
+    id: city
+    attributes:
+      label: City
+      description: Or "Unincorporated county".
+    validations:
+      required: true
+  - type: dropdown
+    id: figure
+    attributes:
+      label: Which figure?
+      options:
+        - "Application wait (planning application to approval)"
+        - "Issued wait (permit application to permit)"
+        - "Finalized wait (permit to finished home)"
+        - Homes permitted
+        - Backyard-unit permits on file
+        - A note about how the city records things
+        - A downloaded file
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: shown
+    attributes:
+      label: What does the site say now?
+    validations:
+      required: true
+  - type: textarea
+    id: right
+    attributes:
+      label: What should it say, and how do you know?
+      description: A public link, a report name or a short explanation all help. "I don't know the right number, but this can't be it" is fine too.
+    validations:
+      required: true
+  - type: checkboxes
+    id: private
+    attributes:
+      label: Before you post
+      options:
+        - label: Nothing above identifies a person, a property or a permit.
+          required: true

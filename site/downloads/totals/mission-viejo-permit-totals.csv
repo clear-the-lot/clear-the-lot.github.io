@@ -1,0 +1,20 @@
+city,section,measure,housing_type,value,unit,middle_half_low,middle_half_high,records,source,last_updated,status,period,caution
+Mission Viejo,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"City totals only. This file has no individual permits. NA means there is no figure, not zero."
+Mission Viejo,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"Prototype, not legal or financial advice. Check with the city before relying on a figure."
+Mission Viejo,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"Waits are medians of elapsed months, all sides included: they also hold the applicant's time, and cannot show who caused a wait. Homes still waiting are in no median, so waits read shorter than the truth."
+Mission Viejo,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,City portal and state report (APR) figures are separate rows and are never blended. The state report is used only where there is no city portal figure.
+Mission Viejo,homes,homes permitted,all,306,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Mission Viejo,homes,homes permitted,Backyard units,96,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Mission Viejo,homes,homes permitted,Houses,51,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Mission Viejo,homes,homes permitted,Attached houses,24,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Mission Viejo,homes,homes permitted,2 to 4 units,8,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Mission Viejo,homes,homes permitted,5 or more units,127,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Mission Viejo,wait,application,all,NA,months,NA,NA,1,State report,2026-11-07,not shown,step finished 2023 to 2025,Planning application to planning approval. Too few usable dates to show a wait.
+Mission Viejo,wait,issued,all,5.2,months,3.9,7.6,56,State report,2026-11-07,doubtful,step finished 2023 to 2025,Permit application to building permit. Doubtful: many dates fall after their report year.
+Mission Viejo,wait,finalized,all,8.8,months,6,14.9,41,State report,2026-11-07,doubtful,step finished 2023 to 2025,Building permit to finished home. Mostly construction time. Doubtful: many dates fall after their report year.
+Mission Viejo,backyard units,permits since 2021,all,146,permits,NA,NA,NA,State report,2026-11-07,shown,since 2021,none
+Mission Viejo,backyard units,matched to an application,all,114,permits,NA,NA,NA,State report,2026-11-07,shown,since 2021,A missing match can come from how the city filed or from how we match.
+Mission Viejo,dates,dates checked,all,1895,dates,NA,NA,NA,State report,2026-11-07,shown,NA,none
+Mission Viejo,dates,dates after their report year,all,14,dates,NA,NA,NA,State report,2026-11-07,shown,NA,none
+Mission Viejo,city note,check this,all,NA,NA,NA,NA,NA,State report,2026-11-07,note,NA,"14 of 1,895 dates fall after the report year they are filed under. The error is in the state's published file. We cannot tell who introduced it."
+Mission Viejo,city note,what we are missing,all,NA,NA,NA,NA,NA,City portal,NA,note,NA,Its public records do not say which permits are homes.

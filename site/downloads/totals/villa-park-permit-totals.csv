@@ -1,0 +1,16 @@
+city,section,measure,housing_type,value,unit,middle_half_low,middle_half_high,records,source,last_updated,status,period,caution
+Villa Park,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"City totals only. This file has no individual permits. NA means there is no figure, not zero."
+Villa Park,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"Prototype, not legal or financial advice. Check with the city before relying on a figure."
+Villa Park,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"Waits are medians of elapsed months, all sides included: they also hold the applicant's time, and cannot show who caused a wait. Homes still waiting are in no median, so waits read shorter than the truth."
+Villa Park,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,City portal and state report (APR) figures are separate rows and are never blended. The state report is used only where there is no city portal figure.
+Villa Park,homes,homes permitted,all,52,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Villa Park,homes,homes permitted,Backyard units,39,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Villa Park,homes,homes permitted,Houses,13,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Villa Park,wait,application,all,NA,months,NA,NA,0,State report,2026-11-07,not shown,step finished 2023 to 2025,"Planning application to planning approval. City portal not collected yet, and too few usable state dates to show a wait."
+Villa Park,wait,issued,all,NA,months,NA,NA,5,State report,2026-11-07,not shown,step finished 2023 to 2025,"Permit application to building permit. City portal not collected yet, and too few usable state dates to show a wait."
+Villa Park,wait,finalized,all,NA,months,NA,NA,3,State report,2026-11-07,not shown,step finished 2023 to 2025,"Building permit to finished home. Mostly construction time. City portal not collected yet, and too few usable state dates to show a wait."
+Villa Park,backyard units,permits since 2021,all,23,permits,NA,NA,NA,State report,2026-11-07,shown,since 2021,none
+Villa Park,backyard units,matched to an application,all,13,permits,NA,NA,NA,State report,2026-11-07,shown,since 2021,A missing match can come from how the city filed or from how we match.
+Villa Park,dates,dates checked,all,82,dates,NA,NA,NA,State report,2026-11-07,shown,NA,none
+Villa Park,dates,dates after their report year,all,0,dates,NA,NA,NA,State report,2026-11-07,shown,NA,none
+Villa Park,city note,what we are missing,all,NA,NA,NA,NA,NA,City portal,NA,note,NA,We have not collected city portal records here yet.

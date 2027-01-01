@@ -1,0 +1,16 @@
+city,section,measure,housing_type,value,unit,middle_half_low,middle_half_high,records,source,last_updated,status,period,caution
+Aliso Viejo,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"City totals only. This file has no individual permits. NA means there is no figure, not zero."
+Aliso Viejo,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"Prototype, not legal or financial advice. Check with the city before relying on a figure."
+Aliso Viejo,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"Waits are medians of elapsed months, all sides included: they also hold the applicant's time, and cannot show who caused a wait. Homes still waiting are in no median, so waits read shorter than the truth."
+Aliso Viejo,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,City portal and state report (APR) figures are separate rows and are never blended. The state report is used only where there is no city portal figure.
+Aliso Viejo,homes,homes permitted,all,3,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Aliso Viejo,homes,homes permitted,Backyard units,3,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Aliso Viejo,wait,application,all,NA,months,NA,NA,3,City portal,2026-12-14,not shown,applications since 2023-01-01,Planning application to planning approval. Too few usable dates to show a wait.
+Aliso Viejo,wait,issued,all,0,months,0,2.6,11,City portal,2026-12-14,doubtful,applications since 2023-01-01,Permit application to building permit. Doubtful: many records show both steps on one day or almost. Preliminary: under 20 records.
+Aliso Viejo,wait,finalized,all,NA,months,NA,NA,8,City portal,2026-12-14,not shown,permits issued since 2023-01-01,Building permit to finished home. Mostly construction time. Too few usable dates to show a wait.
+Aliso Viejo,wait by type,issued,Backyard units,0,months,0,2.6,11,City portal,2026-12-14,not compared,applications since 2023-01-01,"Not compared: few permits, one batch, or type unclear."
+Aliso Viejo,backyard units,permits since 2021,all,3,permits,NA,NA,NA,State report,2026-11-07,shown,since 2021,none
+Aliso Viejo,backyard units,matched to an application,all,0,permits,NA,NA,NA,State report,2026-11-07,shown,since 2021,A missing match can come from how the city filed or from how we match. Too few permits to show a share.
+Aliso Viejo,dates,dates checked,all,9,dates,NA,NA,NA,State report,2026-11-07,shown,NA,none
+Aliso Viejo,dates,dates after their report year,all,0,dates,NA,NA,NA,State report,2026-11-07,shown,NA,none
+Aliso Viejo,city note,what we are missing,all,NA,NA,NA,NA,NA,City portal,2026-12-14,note,NA,"We have applications from January 2023 on, so longer waits are missing."

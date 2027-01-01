@@ -1,0 +1,19 @@
+city,section,measure,housing_type,value,unit,middle_half_low,middle_half_high,records,source,last_updated,status,period,caution
+Unincorporated county,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"City totals only. This file has no individual permits. NA means there is no figure, not zero."
+Unincorporated county,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"Prototype, not legal or financial advice. Check with the city before relying on a figure."
+Unincorporated county,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"Waits are medians of elapsed months, all sides included: they also hold the applicant's time, and cannot show who caused a wait. Homes still waiting are in no median, so waits read shorter than the truth."
+Unincorporated county,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,City portal and state report (APR) figures are separate rows and are never blended. The state report is used only where there is no city portal figure.
+Unincorporated county,homes,homes permitted,all,2886,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Unincorporated county,homes,homes permitted,Backyard units,372,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Unincorporated county,homes,homes permitted,Houses,1620,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Unincorporated county,homes,homes permitted,Attached houses,207,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Unincorporated county,homes,homes permitted,2 to 4 units,310,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Unincorporated county,homes,homes permitted,5 or more units,377,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Unincorporated county,wait,application,all,NA,months,NA,NA,0,State report,2026-11-07,not shown,step finished 2023 to 2025,"Planning application to planning approval. City portal not collected yet, and too few usable state dates to show a wait."
+Unincorporated county,wait,issued,all,NA,months,NA,NA,0,State report,2026-11-07,not shown,step finished 2023 to 2025,"Permit application to building permit. City portal not collected yet, and too few usable state dates to show a wait."
+Unincorporated county,wait,finalized,all,8,months,6.4,11.9,613,State report,2026-11-07,shown,step finished 2023 to 2025,Building permit to finished home. Mostly construction time.
+Unincorporated county,backyard units,permits since 2021,all,281,permits,NA,NA,NA,State report,2026-11-07,shown,since 2021,none
+Unincorporated county,backyard units,matched to an application,all,0,permits,NA,NA,NA,State report,2026-11-07,shown,since 2021,A missing match can come from how the city filed or from how we match.
+Unincorporated county,dates,dates checked,all,4678,dates,NA,NA,NA,State report,2026-11-07,shown,NA,none
+Unincorporated county,dates,dates after their report year,all,0,dates,NA,NA,NA,State report,2026-11-07,shown,NA,none
+Unincorporated county,city note,what we are missing,all,NA,NA,NA,NA,NA,City portal,NA,note,NA,We have not collected city portal records here yet.

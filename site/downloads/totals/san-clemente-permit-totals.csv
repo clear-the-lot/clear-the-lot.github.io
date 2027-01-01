@@ -1,0 +1,21 @@
+city,section,measure,housing_type,value,unit,middle_half_low,middle_half_high,records,source,last_updated,status,period,caution
+San Clemente,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"City totals only. This file has no individual permits. NA means there is no figure, not zero."
+San Clemente,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"Prototype, not legal or financial advice. Check with the city before relying on a figure."
+San Clemente,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"Waits are medians of elapsed months, all sides included: they also hold the applicant's time, and cannot show who caused a wait. Homes still waiting are in no median, so waits read shorter than the truth."
+San Clemente,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,City portal and state report (APR) figures are separate rows and are never blended. The state report is used only where there is no city portal figure.
+San Clemente,homes,homes permitted,all,537,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+San Clemente,homes,homes permitted,Backyard units,183,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+San Clemente,homes,homes permitted,Houses,147,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+San Clemente,homes,homes permitted,2 to 4 units,50,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+San Clemente,homes,homes permitted,5 or more units,157,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+San Clemente,wait,application,all,6.7,months,0.5,8.8,25,City portal,2026-12-15,shown,applications since 2023-01-01,Planning application to planning approval.
+San Clemente,wait,issued,all,5.7,months,4.4,11.9,165,City portal,2026-12-15,shown,applications since 2023-01-01,Permit application to building permit.
+San Clemente,wait,finalized,all,8.2,months,5.3,13.6,81,City portal,2026-12-15,shown,permits issued since 2023-01-01,Building permit to finished home. Mostly construction time.
+San Clemente,wait,still waiting,all,105,applications,NA,NA,NA,City portal,2026-12-15,shown,NA,"Open applications, in no median."
+San Clemente,wait by type,issued,Backyard units,5.2,months,4.4,8.4,119,City portal,2026-12-15,shown,applications since 2023-01-01,none
+San Clemente,wait by type,issued,Houses,10.8,months,5.3,19.7,37,City portal,2026-12-15,shown,applications since 2023-01-01,none
+San Clemente,backyard units,permits since 2021,all,142,permits,NA,NA,NA,State report,2026-11-07,shown,since 2021,none
+San Clemente,backyard units,matched to an application,all,141,permits,NA,NA,NA,State report,2026-11-07,shown,since 2021,A missing match can come from how the city filed or from how we match.
+San Clemente,dates,dates checked,all,859,dates,NA,NA,NA,State report,2026-11-07,shown,NA,none
+San Clemente,dates,dates after their report year,all,1,dates,NA,NA,NA,State report,2026-11-07,shown,NA,none
+San Clemente,city note,what we are missing,all,NA,NA,NA,NA,NA,City portal,2026-12-15,note,NA,"We have applications from January 2023 on, so longer waits are missing."

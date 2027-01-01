@@ -1,0 +1,21 @@
+city,section,measure,housing_type,value,unit,middle_half_low,middle_half_high,records,source,last_updated,status,period,caution
+Brea,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"City totals only. This file has no individual permits. NA means there is no figure, not zero."
+Brea,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"Prototype, not legal or financial advice. Check with the city before relying on a figure."
+Brea,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"Waits are medians of elapsed months, all sides included: they also hold the applicant's time, and cannot show who caused a wait. Homes still waiting are in no median, so waits read shorter than the truth."
+Brea,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,City portal and state report (APR) figures are separate rows and are never blended. The state report is used only where there is no city portal figure.
+Brea,homes,homes permitted,all,1183,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Brea,homes,homes permitted,Backyard units,91,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Brea,homes,homes permitted,Houses,59,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Brea,homes,homes permitted,2 to 4 units,18,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Brea,homes,homes permitted,5 or more units,1015,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Brea,wait,application,all,NA,months,NA,NA,4,State report,2026-11-07,not shown,step finished 2023 to 2025,Planning application to planning approval. Too few usable dates to show a wait.
+Brea,wait,issued,all,6.5,months,5,9.3,37,City portal,2026-12-20,shown,applications since 2023-01-01,Permit application to building permit.
+Brea,wait,finalized,all,5.4,months,2.1,7.1,12,City portal,2026-12-20,preliminary,permits issued since 2023-01-01,Building permit to finished home. Mostly construction time. Preliminary: under 20 records.
+Brea,wait,still waiting,all,39,applications,NA,NA,NA,City portal,2026-12-20,shown,NA,"Open applications, in no median."
+Brea,wait by type,issued,Backyard units,6.5,months,4.6,9.2,35,City portal,2026-12-20,shown,applications since 2023-01-01,none
+Brea,backyard units,permits since 2021,all,84,permits,NA,NA,NA,State report,2026-11-07,shown,since 2021,none
+Brea,backyard units,matched to an application,all,49,permits,NA,NA,NA,State report,2026-11-07,shown,since 2021,A missing match can come from how the city filed or from how we match.
+Brea,dates,dates checked,all,585,dates,NA,NA,NA,State report,2026-11-07,shown,NA,none
+Brea,dates,dates after their report year,all,8,dates,NA,NA,NA,State report,2026-11-07,shown,NA,none
+Brea,city note,check this,all,NA,NA,NA,NA,NA,State report,2026-11-07,note,NA,"129 records share one finish date, January 1, 2019."
+Brea,city note,what we are missing,all,NA,NA,NA,NA,NA,City portal,2026-12-20,note,NA,Issue dates come from the state report.

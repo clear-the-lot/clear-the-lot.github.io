@@ -1,0 +1,23 @@
+city,section,measure,housing_type,value,unit,middle_half_low,middle_half_high,records,source,last_updated,status,period,caution
+Westminster,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"City totals only. This file has no individual permits. NA means there is no figure, not zero."
+Westminster,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"Prototype, not legal or financial advice. Check with the city before relying on a figure."
+Westminster,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"Waits are medians of elapsed months, all sides included: they also hold the applicant's time, and cannot show who caused a wait. Homes still waiting are in no median, so waits read shorter than the truth."
+Westminster,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,City portal and state report (APR) figures are separate rows and are never blended. The state report is used only where there is no city portal figure.
+Westminster,homes,homes permitted,all,1311,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Westminster,homes,homes permitted,Backyard units,1013,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Westminster,homes,homes permitted,Houses,28,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Westminster,homes,homes permitted,Attached houses,31,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Westminster,homes,homes permitted,2 to 4 units,74,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Westminster,homes,homes permitted,5 or more units,165,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Westminster,wait,application,all,3.8,months,2.5,7.4,473,City portal,2026-12-13,shown,applications since 2023-01-01,Planning application to planning approval.
+Westminster,wait,issued,all,4.4,months,3.1,6.9,747,City portal,2026-12-13,shown,applications since 2023-01-01,Permit application to building permit.
+Westminster,wait,finalized,all,7.1,months,5.1,9.2,513,City portal,2026-12-13,shown,permits issued since 2023-01-01,Building permit to finished home. Mostly construction time.
+Westminster,wait,still waiting,all,237,applications,NA,NA,NA,City portal,2026-12-13,shown,NA,"Open applications, in no median."
+Westminster,wait by type,issued,Backyard units,4.4,months,3.2,6.8,675,City portal,2026-12-13,shown,applications since 2023-01-01,none
+Westminster,wait by type,issued,Houses or duplexes,7.1,months,4.9,14,38,City portal,2026-12-13,shown,applications since 2023-01-01,none
+Westminster,wait by type,issued,Multi-family,0.7,months,0.7,6.2,34,City portal,2026-12-13,shown,applications since 2023-01-01,none
+Westminster,backyard units,permits since 2021,all,901,permits,NA,NA,NA,State report,2026-11-07,shown,since 2021,none
+Westminster,backyard units,matched to an application,all,872,permits,NA,NA,NA,State report,2026-11-07,shown,since 2021,A missing match can come from how the city filed or from how we match.
+Westminster,dates,dates checked,all,2596,dates,NA,NA,NA,State report,2026-11-07,shown,NA,none
+Westminster,dates,dates after their report year,all,1,dates,NA,NA,NA,State report,2026-11-07,shown,NA,none
+Westminster,city note,what we are missing,all,NA,NA,NA,NA,NA,City portal,2026-12-13,note,NA,"We have applications from January 2023 on, so longer waits are missing."

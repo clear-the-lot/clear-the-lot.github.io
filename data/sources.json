@@ -1,0 +1,30 @@
+{
+ "_help": "The day each source was collected. Change a date only when you collected that source again. The build stops if a city's portal figures change and its date does not.",
+ "state": {
+  "downloaded": "2026-11-07",
+  "reports": "2018 to 2025"
+ },
+ "portal": {
+  "Aliso Viejo": "2026-12-14",
+  "Anaheim": "2026-12-23",
+  "Brea": "2026-12-20",
+  "Costa Mesa": "2026-12-15",
+  "Fullerton": "2026-12-13",
+  "Garden Grove": "2026-12-15",
+  "Huntington Beach": "2026-12-16",
+  "Irvine": "2026-12-21",
+  "La Habra": "2026-12-14",
+  "Laguna Beach": "2026-11-10",
+  "Laguna Hills": "2026-12-14",
+  "Laguna Niguel": "2026-12-14",
+  "Lake Forest": "2026-12-14",
+  "Newport Beach": "2026-12-28",
+  "Orange": "2026-12-23",
+  "San Clemente": "2026-12-15",
+  "Santa Ana": "2026-12-30",
+  "Seal Beach": "2026-11-20",
+  "Tustin": "2026-12-14",
+  "Westminster": "2026-12-13",
+  "Yorba Linda": "2026-11-15"
+ }
+}

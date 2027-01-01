@@ -1,0 +1,21 @@
+city,section,measure,housing_type,value,unit,middle_half_low,middle_half_high,records,source,last_updated,status,period,caution
+Stanton,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"City totals only. This file has no individual permits. NA means there is no figure, not zero."
+Stanton,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"Prototype, not legal or financial advice. Check with the city before relying on a figure."
+Stanton,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"Waits are medians of elapsed months, all sides included: they also hold the applicant's time, and cannot show who caused a wait. Homes still waiting are in no median, so waits read shorter than the truth."
+Stanton,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,City portal and state report (APR) figures are separate rows and are never blended. The state report is used only where there is no city portal figure.
+Stanton,homes,homes permitted,all,731,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Stanton,homes,homes permitted,Backyard units,186,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Stanton,homes,homes permitted,Houses,140,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Stanton,homes,homes permitted,Attached houses,309,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Stanton,homes,homes permitted,2 to 4 units,6,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Stanton,homes,homes permitted,5 or more units,30,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Stanton,homes,homes permitted,Mobile homes,60,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Stanton,wait,application,all,NA,months,NA,NA,3,State report,2026-11-07,not shown,step finished 2023 to 2025,"Planning application to planning approval. City portal not collected yet, and too few usable state dates to show a wait."
+Stanton,wait,issued,all,NA,months,NA,NA,5,State report,2026-11-07,not shown,step finished 2023 to 2025,"Permit application to building permit. City portal not collected yet, and too few usable state dates to show a wait."
+Stanton,wait,finalized,all,12.9,months,9.7,20.7,45,State report,2026-11-07,shown,step finished 2023 to 2025,Building permit to finished home. Mostly construction time.
+Stanton,backyard units,permits since 2021,all,144,permits,NA,NA,NA,State report,2026-11-07,shown,since 2021,none
+Stanton,backyard units,matched to an application,all,3,permits,NA,NA,NA,State report,2026-11-07,shown,since 2021,A missing match can come from how the city filed or from how we match.
+Stanton,dates,dates checked,all,1237,dates,NA,NA,NA,State report,2026-11-07,shown,NA,none
+Stanton,dates,dates after their report year,all,13,dates,NA,NA,NA,State report,2026-11-07,shown,NA,none
+Stanton,city note,check this,all,NA,NA,NA,NA,NA,State report,2026-11-07,note,NA,"13 of 1,237 dates fall after the report year they are filed under. The error is in the state's published file. We cannot tell who introduced it."
+Stanton,city note,what we are missing,all,NA,NA,NA,NA,NA,City portal,NA,note,NA,We have not collected city portal records here yet.

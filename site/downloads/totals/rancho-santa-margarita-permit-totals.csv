@@ -1,0 +1,16 @@
+city,section,measure,housing_type,value,unit,middle_half_low,middle_half_high,records,source,last_updated,status,period,caution
+Rancho Santa Margarita,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"City totals only. This file has no individual permits. NA means there is no figure, not zero."
+Rancho Santa Margarita,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"Prototype, not legal or financial advice. Check with the city before relying on a figure."
+Rancho Santa Margarita,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"Waits are medians of elapsed months, all sides included: they also hold the applicant's time, and cannot show who caused a wait. Homes still waiting are in no median, so waits read shorter than the truth."
+Rancho Santa Margarita,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,City portal and state report (APR) figures are separate rows and are never blended. The state report is used only where there is no city portal figure.
+Rancho Santa Margarita,homes,homes permitted,all,7,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Rancho Santa Margarita,homes,homes permitted,Backyard units,6,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Rancho Santa Margarita,homes,homes permitted,Attached houses,1,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Rancho Santa Margarita,wait,application,all,NA,months,NA,NA,0,State report,2026-11-07,not shown,step finished 2023 to 2025,"Planning application to planning approval. City portal not collected yet, and too few usable state dates to show a wait."
+Rancho Santa Margarita,wait,issued,all,NA,months,NA,NA,5,State report,2026-11-07,not shown,step finished 2023 to 2025,"Permit application to building permit. City portal not collected yet, and too few usable state dates to show a wait."
+Rancho Santa Margarita,wait,finalized,all,NA,months,NA,NA,1,State report,2026-11-07,not shown,step finished 2023 to 2025,"Building permit to finished home. Mostly construction time. City portal not collected yet, and too few usable state dates to show a wait."
+Rancho Santa Margarita,backyard units,permits since 2021,all,10,permits,NA,NA,NA,State report,2026-11-07,shown,since 2021,none
+Rancho Santa Margarita,backyard units,matched to an application,all,10,permits,NA,NA,NA,State report,2026-11-07,shown,since 2021,A missing match can come from how the city filed or from how we match.
+Rancho Santa Margarita,dates,dates checked,all,33,dates,NA,NA,NA,State report,2026-11-07,shown,NA,none
+Rancho Santa Margarita,dates,dates after their report year,all,0,dates,NA,NA,NA,State report,2026-11-07,shown,NA,none
+Rancho Santa Margarita,city note,what we are missing,all,NA,NA,NA,NA,NA,City portal,NA,note,NA,We have not collected city portal records here yet.

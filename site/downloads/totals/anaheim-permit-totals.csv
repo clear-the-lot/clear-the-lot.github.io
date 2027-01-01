@@ -1,0 +1,23 @@
+city,section,measure,housing_type,value,unit,middle_half_low,middle_half_high,records,source,last_updated,status,period,caution
+Anaheim,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"City totals only. This file has no individual permits. NA means there is no figure, not zero."
+Anaheim,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"Prototype, not legal or financial advice. Check with the city before relying on a figure."
+Anaheim,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"Waits are medians of elapsed months, all sides included: they also hold the applicant's time, and cannot show who caused a wait. Homes still waiting are in no median, so waits read shorter than the truth."
+Anaheim,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,City portal and state report (APR) figures are separate rows and are never blended. The state report is used only where there is no city portal figure.
+Anaheim,homes,homes permitted,all,6150,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Anaheim,homes,homes permitted,Backyard units,1245,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Anaheim,homes,homes permitted,Houses,182,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Anaheim,homes,homes permitted,Attached houses,1892,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Anaheim,homes,homes permitted,2 to 4 units,10,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Anaheim,homes,homes permitted,5 or more units,2821,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Anaheim,wait,application,all,NA,months,NA,NA,3,State report,2026-11-07,not shown,step finished 2023 to 2025,Planning application to planning approval. Too few usable dates to show a wait.
+Anaheim,wait,issued,all,6.2,months,4.4,10.8,319,City portal,2026-12-23,shown,applications since 2023-01-01,Permit application to building permit.
+Anaheim,wait,finalized,all,9,months,7.1,12.8,765,City portal,2026-12-23,shown,permits issued since 2023-01-01,Building permit to finished home. Mostly construction time.
+Anaheim,backyard units,permits since 2021,all,1684,permits,NA,NA,NA,State report,2026-11-07,shown,since 2021,none
+Anaheim,backyard units,matched to an application,all,1683,permits,NA,NA,NA,State report,2026-11-07,shown,since 2021,A missing match can come from how the city filed or from how we match.
+Anaheim,dates,dates checked,all,6790,dates,NA,NA,NA,State report,2026-11-07,shown,NA,none
+Anaheim,dates,dates after their report year,all,52,dates,NA,NA,NA,State report,2026-11-07,shown,NA,none
+Anaheim,city note,check this,all,NA,NA,NA,NA,NA,State report,2026-11-07,note,NA,"52 of 6,790 dates fall after the report year they are filed under. The error is in the state's published file. We cannot tell who introduced it."
+Anaheim,city note,check this,all,NA,NA,NA,NA,NA,City portal,2026-12-23,note,NA,8 permits show an application date after the issue date.
+Anaheim,city note,how this city records it,all,NA,NA,NA,NA,NA,State report,2026-11-07,note,NA,"All 1,856 backyard-unit records with both dates show approval and permit on one day. The state tells cities with no separate approval step to report it that way."
+Anaheim,city note,what we are missing,all,NA,NA,NA,NA,NA,City portal,2026-12-23,note,NA,"We have an application date for 514 of 1,098 permits."
+Anaheim,city note,what we are missing,all,NA,NA,NA,NA,NA,City portal,2026-12-23,note,NA,"The city uses one permit name for every home, so we cannot split its waits."

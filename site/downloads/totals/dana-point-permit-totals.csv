@@ -1,0 +1,20 @@
+city,section,measure,housing_type,value,unit,middle_half_low,middle_half_high,records,source,last_updated,status,period,caution
+Dana Point,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"City totals only. This file has no individual permits. NA means there is no figure, not zero."
+Dana Point,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"Prototype, not legal or financial advice. Check with the city before relying on a figure."
+Dana Point,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"Waits are medians of elapsed months, all sides included: they also hold the applicant's time, and cannot show who caused a wait. Homes still waiting are in no median, so waits read shorter than the truth."
+Dana Point,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,City portal and state report (APR) figures are separate rows and are never blended. The state report is used only where there is no city portal figure.
+Dana Point,homes,homes permitted,all,513,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Dana Point,homes,homes permitted,Backyard units,66,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Dana Point,homes,homes permitted,Houses,146,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Dana Point,homes,homes permitted,Attached houses,163,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Dana Point,homes,homes permitted,2 to 4 units,15,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Dana Point,homes,homes permitted,5 or more units,109,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Dana Point,homes,homes permitted,Mobile homes,14,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Dana Point,wait,application,all,3.8,months,0,12.5,39,State report,2026-11-07,doubtful,step finished 2023 to 2025,Planning application to planning approval. Doubtful: many records show both steps on one day or almost.
+Dana Point,wait,issued,all,12.3,months,7.1,23.6,60,State report,2026-11-07,shown,step finished 2023 to 2025,Permit application to building permit.
+Dana Point,wait,finalized,all,23.3,months,10.5,31.2,59,State report,2026-11-07,shown,step finished 2023 to 2025,Building permit to finished home. Mostly construction time.
+Dana Point,backyard units,permits since 2021,all,42,permits,NA,NA,NA,State report,2026-11-07,shown,since 2021,none
+Dana Point,backyard units,matched to an application,all,37,permits,NA,NA,NA,State report,2026-11-07,shown,since 2021,A missing match can come from how the city filed or from how we match.
+Dana Point,dates,dates checked,all,785,dates,NA,NA,NA,State report,2026-11-07,shown,NA,none
+Dana Point,dates,dates after their report year,all,1,dates,NA,NA,NA,State report,2026-11-07,shown,NA,none
+Dana Point,city note,what we are missing,all,NA,NA,NA,NA,NA,City portal,NA,note,NA,We have not collected city portal records here yet.

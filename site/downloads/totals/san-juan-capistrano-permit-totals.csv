@@ -1,0 +1,20 @@
+city,section,measure,housing_type,value,unit,middle_half_low,middle_half_high,records,source,last_updated,status,period,caution
+San Juan Capistrano,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"City totals only. This file has no individual permits. NA means there is no figure, not zero."
+San Juan Capistrano,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"Prototype, not legal or financial advice. Check with the city before relying on a figure."
+San Juan Capistrano,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"Waits are medians of elapsed months, all sides included: they also hold the applicant's time, and cannot show who caused a wait. Homes still waiting are in no median, so waits read shorter than the truth."
+San Juan Capistrano,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,City portal and state report (APR) figures are separate rows and are never blended. The state report is used only where there is no city portal figure.
+San Juan Capistrano,homes,homes permitted,all,801,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+San Juan Capistrano,homes,homes permitted,Backyard units,117,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+San Juan Capistrano,homes,homes permitted,Houses,413,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+San Juan Capistrano,homes,homes permitted,2 to 4 units,71,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+San Juan Capistrano,homes,homes permitted,5 or more units,147,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+San Juan Capistrano,homes,homes permitted,Mobile homes,53,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+San Juan Capistrano,wait,application,all,NA,months,NA,NA,0,State report,2026-11-07,not shown,step finished 2023 to 2025,"Planning application to planning approval. City portal not collected yet, and too few usable state dates to show a wait."
+San Juan Capistrano,wait,issued,all,NA,months,NA,NA,0,State report,2026-11-07,not shown,step finished 2023 to 2025,"Permit application to building permit. City portal not collected yet, and too few usable state dates to show a wait."
+San Juan Capistrano,wait,finalized,all,8.6,months,5,12.5,79,State report,2026-11-07,shown,step finished 2023 to 2025,Building permit to finished home. Mostly construction time.
+San Juan Capistrano,backyard units,permits since 2021,all,57,permits,NA,NA,NA,State report,2026-11-07,shown,since 2021,none
+San Juan Capistrano,backyard units,matched to an application,all,0,permits,NA,NA,NA,State report,2026-11-07,shown,since 2021,A missing match can come from how the city filed or from how we match.
+San Juan Capistrano,dates,dates checked,all,467,dates,NA,NA,NA,State report,2026-11-07,shown,NA,none
+San Juan Capistrano,dates,dates after their report year,all,3,dates,NA,NA,NA,State report,2026-11-07,shown,NA,none
+San Juan Capistrano,city note,check this,all,NA,NA,NA,NA,NA,State report,2026-11-07,note,NA,"Approval dates look like placeholders: January 1, 2020 on 15 of the 18 backyard units that have one."
+San Juan Capistrano,city note,what we are missing,all,NA,NA,NA,NA,NA,City portal,NA,note,NA,We have not collected city portal records here yet.

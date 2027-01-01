@@ -1,0 +1,8 @@
+city,report_year,housing_type,tenure,approval_date,units_approved,permit_date,units_permitted,final_date,units_finished,date_after_report_year
+Aliso Viejo,2019,Mobile home,Renter,,0,,0,2019-07-31,200,
+Aliso Viejo,2024,Backyard unit (ADU),Owner,2024-04-25,1,,0,,0,
+Aliso Viejo,2024,Backyard unit (ADU),Owner,2024-06-05,1,2024-06-05,1,,0,
+Aliso Viejo,2025,Attached house,Owner,2025-12-03,61,,0,,0,
+Aliso Viejo,2025,Backyard unit (ADU),Owner,,0,,0,2025-06-19,1,
+Aliso Viejo,2025,Backyard unit (ADU),Owner,,0,2025-06-19,1,,0,
+Aliso Viejo,2025,Backyard unit (ADU),Owner,2025-02-05,1,2025-05-19,1,,0,

@@ -1,0 +1,22 @@
+city,section,measure,housing_type,value,unit,middle_half_low,middle_half_high,records,source,last_updated,status,period,caution
+Laguna Beach,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"City totals only. This file has no individual permits. NA means there is no figure, not zero."
+Laguna Beach,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"Prototype, not legal or financial advice. Check with the city before relying on a figure."
+Laguna Beach,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"Waits are medians of elapsed months, all sides included: they also hold the applicant's time, and cannot show who caused a wait. Homes still waiting are in no median, so waits read shorter than the truth."
+Laguna Beach,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,City portal and state report (APR) figures are separate rows and are never blended. The state report is used only where there is no city portal figure.
+Laguna Beach,homes,homes permitted,all,484,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Laguna Beach,homes,homes permitted,Backyard units,371,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Laguna Beach,homes,homes permitted,Houses,88,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Laguna Beach,homes,homes permitted,Attached houses,18,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Laguna Beach,homes,homes permitted,2 to 4 units,7,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Laguna Beach,wait,application,all,2.6,months,1.5,5.8,500,City portal,2026-11-10,shown,applications since 2023-01-01,Planning application to planning approval.
+Laguna Beach,wait,issued,all,4.8,months,0.9,7.7,306,City portal,2026-11-10,shown,applications since 2023-01-01,Permit application to building permit.
+Laguna Beach,wait,finalized,all,10.8,months,6.3,15.9,130,City portal,2026-11-10,shown,permits issued since 2023-01-01,Building permit to finished home. Mostly construction time.
+Laguna Beach,wait,still waiting,all,144,applications,NA,NA,NA,City portal,2026-11-10,shown,NA,"Open applications, in no median."
+Laguna Beach,wait by type,issued,Backyard units,4,months,0.9,7.3,254,City portal,2026-11-10,shown,applications since 2023-01-01,none
+Laguna Beach,wait by type,issued,Houses,7.5,months,3.4,10.6,50,City portal,2026-11-10,shown,applications since 2023-01-01,none
+Laguna Beach,backyard units,permits since 2021,all,427,permits,NA,NA,NA,State report,2026-11-07,shown,since 2021,none
+Laguna Beach,backyard units,matched to an application,all,393,permits,NA,NA,NA,State report,2026-11-07,shown,since 2021,A missing match can come from how the city filed or from how we match.
+Laguna Beach,dates,dates checked,all,1240,dates,NA,NA,NA,State report,2026-11-07,shown,NA,none
+Laguna Beach,dates,dates after their report year,all,6,dates,NA,NA,NA,State report,2026-11-07,shown,NA,none
+Laguna Beach,city note,check this,all,NA,NA,NA,NA,NA,State report,2026-11-07,note,NA,97 of 244 approvals carry the same date as the application. The city portal shows a wait of 2.8 months.
+Laguna Beach,city note,what we are missing,all,NA,NA,NA,NA,NA,City portal,2026-11-10,note,NA,"We have applications from January 2023 on, so longer waits are missing."

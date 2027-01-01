@@ -1,0 +1,18 @@
+city,section,measure,housing_type,value,unit,middle_half_low,middle_half_high,records,source,last_updated,status,period,caution
+Laguna Hills,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"City totals only. This file has no individual permits. NA means there is no figure, not zero."
+Laguna Hills,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"Prototype, not legal or financial advice. Check with the city before relying on a figure."
+Laguna Hills,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"Waits are medians of elapsed months, all sides included: they also hold the applicant's time, and cannot show who caused a wait. Homes still waiting are in no median, so waits read shorter than the truth."
+Laguna Hills,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,City portal and state report (APR) figures are separate rows and are never blended. The state report is used only where there is no city portal figure.
+Laguna Hills,homes,homes permitted,all,29,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Laguna Hills,homes,homes permitted,Backyard units,27,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Laguna Hills,homes,homes permitted,Houses,2,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Laguna Hills,wait,application,all,NA,months,NA,NA,1,State report,2026-11-07,not shown,step finished 2023 to 2025,Planning application to planning approval. Too few usable dates to show a wait.
+Laguna Hills,wait,issued,all,4.6,months,3,7.8,39,City portal,2026-12-14,shown,applications since 2023-01-01,Permit application to building permit.
+Laguna Hills,wait,finalized,all,9.8,months,5,15.2,16,City portal,2026-12-14,preliminary,permits issued since 2023-01-01,Building permit to finished home. Mostly construction time. Preliminary: under 20 records.
+Laguna Hills,wait,still waiting,all,11,applications,NA,NA,NA,City portal,2026-12-14,shown,NA,"Open applications, in no median."
+Laguna Hills,wait by type,issued,Backyard units,4.2,months,2.5,6.4,35,City portal,2026-12-14,shown,applications since 2023-01-01,none
+Laguna Hills,backyard units,permits since 2021,all,21,permits,NA,NA,NA,State report,2026-11-07,shown,since 2021,none
+Laguna Hills,backyard units,matched to an application,all,0,permits,NA,NA,NA,State report,2026-11-07,shown,since 2021,A missing match can come from how the city filed or from how we match.
+Laguna Hills,dates,dates checked,all,52,dates,NA,NA,NA,State report,2026-11-07,shown,NA,none
+Laguna Hills,dates,dates after their report year,all,0,dates,NA,NA,NA,State report,2026-11-07,shown,NA,none
+Laguna Hills,city note,what we are missing,all,NA,NA,NA,NA,NA,City portal,2026-12-14,note,NA,"We have applications from January 2023 on, so longer waits are missing."

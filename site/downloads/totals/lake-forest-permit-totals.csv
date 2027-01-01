@@ -1,0 +1,20 @@
+city,section,measure,housing_type,value,unit,middle_half_low,middle_half_high,records,source,last_updated,status,period,caution
+Lake Forest,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"City totals only. This file has no individual permits. NA means there is no figure, not zero."
+Lake Forest,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"Prototype, not legal or financial advice. Check with the city before relying on a figure."
+Lake Forest,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"Waits are medians of elapsed months, all sides included: they also hold the applicant's time, and cannot show who caused a wait. Homes still waiting are in no median, so waits read shorter than the truth."
+Lake Forest,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,City portal and state report (APR) figures are separate rows and are never blended. The state report is used only where there is no city portal figure.
+Lake Forest,homes,homes permitted,all,2262,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Lake Forest,homes,homes permitted,Backyard units,88,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Lake Forest,homes,homes permitted,Houses,1400,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Lake Forest,homes,homes permitted,Attached houses,580,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Lake Forest,homes,homes permitted,5 or more units,194,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
+Lake Forest,wait,application,all,NA,months,NA,NA,1,City portal,2026-12-14,not shown,applications since 2023-01-01,Planning application to planning approval. Too few usable dates to show a wait.
+Lake Forest,wait,issued,all,1.7,months,0.9,3.3,340,City portal,2026-12-14,shown,applications since 2023-01-01,Permit application to building permit.
+Lake Forest,wait,finalized,all,8,months,6.7,9.6,289,City portal,2026-12-14,shown,permits issued since 2023-01-01,Building permit to finished home. Mostly construction time.
+Lake Forest,wait by type,issued,Backyard units,5.2,months,2.8,7.1,70,City portal,2026-12-14,shown,applications since 2023-01-01,none
+Lake Forest,wait by type,issued,Other new homes,1.4,months,0.9,2.1,270,City portal,2026-12-14,shown,applications since 2023-01-01,none
+Lake Forest,backyard units,permits since 2021,all,82,permits,NA,NA,NA,State report,2026-11-07,shown,since 2021,none
+Lake Forest,backyard units,matched to an application,all,21,permits,NA,NA,NA,State report,2026-11-07,shown,since 2021,A missing match can come from how the city filed or from how we match.
+Lake Forest,dates,dates checked,all,4265,dates,NA,NA,NA,State report,2026-11-07,shown,NA,none
+Lake Forest,dates,dates after their report year,all,0,dates,NA,NA,NA,State report,2026-11-07,shown,NA,none
+Lake Forest,city note,what we are missing,all,NA,NA,NA,NA,NA,City portal,2026-12-14,note,NA,"We have applications from January 2023 on, so longer waits are missing."
