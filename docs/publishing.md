@@ -1,6 +1,8 @@
 # Publishing for the first time
 
-Steps 1 and 2 were done on January 1, 2027. Nothing is public yet. Steps marked **you** need your own account. Step 3 makes the code public, and publishing cannot be fully taken back.
+The owner approved going public on January 1, 2027.
+
+Steps 1 and 2 were done on January 1, 2027. Steps marked **you** need your own account. Step 3 makes the code public, and publishing cannot be fully taken back.
 
 1. **You: make the organization.** Signed in to GitHub, open <https://github.com/account/organizations/new?plan=free>. Name it
    `clear-the-lot` (it looked free when checked, but that is not a guarantee), use your own email as the contact, and choose that it belongs to your

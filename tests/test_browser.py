@@ -227,3 +227,10 @@ def test_keyboard_can_skip_the_scroll_story(chrome, plain):
     page.wait_for_timeout(200)
     assert page.evaluate("Math.abs(document.querySelector('#table').getBoundingClientRect().top) < 200")
     page.close()
+
+
+def test_the_one_missing_city_is_named(chrome, plain):
+    page = visit(chrome, plain)
+    options = page.inner_text("#find")
+    assert "Laguna Woods" not in options and "Laguna Woods is not listed" in page.inner_text("footer")
+    page.close()
