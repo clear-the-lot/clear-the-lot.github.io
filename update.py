@@ -63,7 +63,7 @@ def assemble(root: Path, staged: Path, keep: dict, accept: dict, today: dt.date)
     outlines = read(root / "data/outlines.json")
     if set(figures) != {o["n"] for o in outlines}:
         stop("The figures do not cover the same cities as the map.", sorted(set(figures) ^ {o["n"] for o in outlines}))
-    new = [build.city(o, figures[o["n"]], written["cities"], sources) for o in outlines]
+    new = [build.city(o, figures[o["n"]], written["cities"], sources, written["issued_starts"]) for o in outlines]
     cannot = [n for n in keep if n not in old or not old[n]["u"]["P"]]
     if cannot:
         stop("These cities have no earlier portal figures to keep.", cannot)

@@ -10,11 +10,11 @@ Costa Mesa,homes,homes permitted,Attached houses,66,homes,NA,NA,NA,State report,
 Costa Mesa,homes,homes permitted,2 to 4 units,6,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
 Costa Mesa,homes,homes permitted,5 or more units,476,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
 Costa Mesa,wait,application,all,6,months,3.6,15.2,43,City portal,2026-12-15,shown,applications since 2023-01-01,Planning application to planning approval.
-Costa Mesa,wait,issued,all,9.2,months,6.6,13.3,157,City portal,2026-12-15,shown,applications since 2023-01-01,Permit application to building permit.
+Costa Mesa,wait,issued,all,9.2,months,6.6,13.3,157,City portal,2026-12-15,shown,applications since 2023-01-01,From the linked application record to building permit. Permits with no link are not counted.
 Costa Mesa,wait,finalized,all,13.5,months,9.9,17.5,108,City portal,2026-12-15,shown,permits issued since 2023-01-01,Building permit to the final date in the city portal. Mostly construction time.
 Costa Mesa,wait,still waiting,all,31,applications,NA,NA,NA,City portal,2026-12-15,shown,NA,"Open applications, in no median."
-Costa Mesa,wait by type,issued,Backyard units,8.7,months,6.5,13,121,City portal,2026-12-15,shown,applications since 2023-01-01,none
-Costa Mesa,wait by type,issued,Houses,10.3,months,8.6,13.7,34,City portal,2026-12-15,shown,applications since 2023-01-01,none
+Costa Mesa,wait by type,issued,Backyard units,8.7,months,6.5,13,121,City portal,2026-12-15,shown,applications since 2023-01-01,From the linked application record to building permit. Permits with no link are not counted.
+Costa Mesa,wait by type,issued,Houses,10.3,months,8.6,13.7,34,City portal,2026-12-15,shown,applications since 2023-01-01,From the linked application record to building permit. Permits with no link are not counted.
 Costa Mesa,backyard units,permits since 2021,all,383,permits,NA,NA,NA,State report,2026-11-07,shown,since 2021,none
 Costa Mesa,backyard units,matched to an application,all,366,permits,NA,NA,NA,State report,2026-11-07,shown,since 2021,A missing match can come from how the city filed or from how we match.
 Costa Mesa,dates,dates checked,all,1243,dates,NA,NA,NA,State report,2026-11-07,shown,NA,none

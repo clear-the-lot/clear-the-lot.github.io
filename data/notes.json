@@ -1,5 +1,10 @@
 {
  "checked": "2026-12-30",
+ "issued_starts": {
+  "Irvine": "From plan check to building permit. Time before plan check is not counted.",
+  "Costa Mesa": "From the linked application record to building permit. Permits with no link are not counted.",
+  "Garden Grove": "From the day the record was created to building permit. That may not be the day someone applied."
+ },
  "cities": {
   "Aliso Viejo": [
    {

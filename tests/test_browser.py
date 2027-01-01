@@ -234,3 +234,12 @@ def test_the_one_missing_city_is_named(chrome, plain):
     options = page.inner_text("#find")
     assert "Laguna Woods" not in options and "Laguna Woods is not listed" in page.inner_text("footer")
     page.close()
+
+
+def test_cities_with_another_start_date_say_so_under_the_number(chrome, plain):
+    page = visit(chrome, plain)
+    for name, says in (("Irvine", "From plan check"), ("Costa Mesa", "From the linked application record"), ("Garden Grove", "From the day the record was created")):
+        page.select_option("#find", label=name)
+        text = page.inner_text("#city .clock")
+        assert says in text and "From permit application" not in text
+    page.close()
