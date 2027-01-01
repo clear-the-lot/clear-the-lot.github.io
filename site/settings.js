@@ -8,11 +8,11 @@ const SETTINGS = {
   creditUrl: "https://ayawningp.github.io/",
 
   // Corrections form for city staff: paste the form's public link. Questions are in docs/corrections-form.md.
-  correctionsForm: "",
+  correctionsForm: "https://docs.google.com/forms/d/e/1FAIpQLScmqFlVNn7G22VgleQ6EmNUGs7rkYfU0STJnTWeuJSkvvXvRg/viewform",
 
   // Public record of corrections: https://github.com/<organization>/<repository>/issues
-  issues: "",
+  issues: "https://github.com/clear-the-lot/clear-the-lot.github.io/issues",
 
   // Visitor counts without cookies: the <code> in https://<code>.goatcounter.com, from your GoatCounter account.
-  goatcounter: "",
+  goatcounter: "ayawningp",
 };
