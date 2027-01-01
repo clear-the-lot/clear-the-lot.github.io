@@ -10,10 +10,10 @@ Garden Grove,homes,homes permitted,Attached houses,34,homes,NA,NA,NA,State repor
 Garden Grove,homes,homes permitted,2 to 4 units,12,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
 Garden Grove,homes,homes permitted,5 or more units,515,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
 Garden Grove,wait,application,all,NA,months,NA,NA,2,State report,2026-11-07,not shown,step finished 2023 to 2025,From the day the city called the housing application complete to planning approval. Too few usable dates to show a wait.
-Garden Grove,wait,issued,all,4.4,months,2.6,6.9,1145,City portal,2026-12-15,shown,applications since 2023-01-01,Permit application to building permit.
+Garden Grove,wait,issued,all,4.4,months,2.6,6.9,1145,City portal,2026-12-15,shown,applications since 2023-01-01,From the day the record was created to building permit. That may not be the day someone applied.
 Garden Grove,wait,finalized,all,11,months,7.4,15.8,858,State report,2026-11-07,shown,step finished 2023 to 2025,Building permit to the day the home was ready to live in. Mostly construction time.
-Garden Grove,wait by type,issued,Backyard units,4.8,months,3.3,7.3,983,City portal,2026-12-15,shown,applications since 2023-01-01,none
-Garden Grove,wait by type,issued,Houses,10.1,months,6.8,14.2,22,City portal,2026-12-15,not compared,applications since 2023-01-01,"Not compared: few permits, one batch, or type unclear."
+Garden Grove,wait by type,issued,Backyard units,4.8,months,3.3,7.3,983,City portal,2026-12-15,shown,applications since 2023-01-01,From the day the record was created to building permit. That may not be the day someone applied.
+Garden Grove,wait by type,issued,Houses,10.1,months,6.8,14.2,22,City portal,2026-12-15,not compared,applications since 2023-01-01,"From the day the record was created to building permit. That may not be the day someone applied. Not compared: few permits, one batch, or type unclear."
 Garden Grove,backyard units,permits since 2021,all,1906,permits,NA,NA,NA,State report,2026-11-07,shown,since 2021,none
 Garden Grove,backyard units,matched to an application,all,1336,permits,NA,NA,NA,State report,2026-11-07,shown,since 2021,A missing match can come from how the city filed or from how we match.
 Garden Grove,dates,dates checked,all,4733,dates,NA,NA,NA,State report,2026-11-07,shown,NA,none

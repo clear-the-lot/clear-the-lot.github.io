@@ -143,3 +143,20 @@ def test_same_day_medians_stay_marked_doubtful():
 def test_download_describes_the_clock_its_source_really_uses(name, stage, says):
     row = next(r for r in build.totals_rows(city(name), "2018 to 2025") if r["section"] == "wait" and r["measure"] == stage)
     assert says in row["caution"]
+
+
+STARTS = [("Irvine", "From plan check to building permit."), ("Costa Mesa", "From the linked application record to building permit."),
+          ("Garden Grove", "From the day the record was created to building permit.")]
+
+
+@pytest.mark.parametrize("name, says", STARTS)
+def test_cities_with_another_start_date_say_so_in_the_download(name, says):
+    rows = build.totals_rows(city(name), "2018 to 2025")
+    for row in (r for r in rows if r["measure"] == "issued" and r["section"] in ("wait", "wait by type")):
+        assert says in row["caution"] and "Permit application to" not in row["caution"], row
+
+
+def test_a_start_note_never_describes_a_state_figure():
+    c = city("Irvine")
+    c["w"][1][5], c["b"] = "S", []
+    assert "plan check" not in next(r for r in build.totals_rows(c, "2018 to 2025") if r["section"] == "wait" and r["measure"] == "issued")["caution"]

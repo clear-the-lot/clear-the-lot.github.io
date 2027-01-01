@@ -28,12 +28,14 @@ def notes(name: str, f: dict, written: dict) -> list:
     return sorted(out, key=lambda x: ORDER[x[0]])
 
 
-def city(outline: dict, f: dict, written: dict, sources: dict) -> dict:
+def city(outline: dict, f: dict, written: dict, sources: dict, starts: dict) -> dict:
     full = [x[1] for x in f["b"] if x[6]]
     gap = round(max(full) - min(full), 1) if len(full) > 1 else None
     portal = any(w[5] == "P" for w in f["w"])
     c = {**outline, **f, "t": notes(outline["n"], f, written), "v": None if gap is None else [gap, int(gap >= LARGE)],
          "u": {"P": sources["portal"].get(outline["n"]) if portal else None, "S": sources["state"]["downloaded"]}}
+    if outline["n"] in starts:          # its portal Issued wait does not start at the permit application
+        c["k"] = starts[outline["n"]]
     return c
 
 
@@ -128,6 +130,8 @@ def totals_rows(c: dict, reports: str) -> list[dict]:
                     "Building permit to the final date in the city portal. Mostly construction time."),
             True: (begins + "planning approval.", begins + "the building permit. Can include planning approval, so do not compare it with a city portal figure.",
                    "Building permit to the day the home was ready to live in. Mostly construction time.")}
+    issued = c.get("k", what[False][1])
+    what[False] = (what[False][0], issued, what[False][2])
     missing = any(t[2] == NOT_COLLECTED for t in c["t"])
     for i, (stage, w) in enumerate(zip(STAGES, c["w"])):
         none, state = w[0] is None, w[5] == "S"
@@ -145,6 +149,7 @@ def totals_rows(c: dict, reports: str) -> list[dict]:
         add("wait by type", "issued", housing_type=t, value=na(med), unit="months", middle_half_low=na(lo), middle_half_high=na(hi),
             records=n, source="City portal", status="shown" if compared else "not compared", period="applications since 2023-01-01",
             caution=" ".join(filter(None, [
+                c.get("k", ""),
                 "Dates are from the city portal. The housing type is the state's label." if label == "state" else "",
                 "" if compared else "Not compared: few permits, one batch, or type unclear."])) or "none")
     n, hit, late, dates = c["r2"]

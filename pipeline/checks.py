@@ -27,7 +27,7 @@ TOTALS = ["city", "section", "measure", "housing_type", "value", "unit", "middle
           "source", "last_updated", "status", "period", "caution"]
 PAGE = {"index.html", "404.html", "settings.js", "story.js", "quarry.js", "vendor/three.min.js", "vendor/three-LICENSE.txt", "vendor/gabarito.woff2",
         "vendor/gabarito-OFL.txt", "data/cities.json", "data/pits.json"}
-CITY_KEYS = {"n", "d", "x", "y", "r", "w", "r2", "h", "t", "ty", "b", "v", "o", "u", "s"}
+CITY_KEYS = {"n", "d", "x", "y", "r", "w", "r2", "h", "t", "ty", "b", "v", "o", "u", "s", "k"}
 
 
 def slug(name: str) -> str:
