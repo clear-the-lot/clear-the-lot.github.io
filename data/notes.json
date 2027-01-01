@@ -170,7 +170,7 @@
    {
     "kind": "way",
     "source": "City portal",
-    "text": "The state report and the city portal give different issue dates, and the result changes with the one you use."
+    "text": "Issue dates here come from the state report. The city portal gives different ones, and the result changes with the one you use."
    },
    {
     "kind": "way",

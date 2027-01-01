@@ -161,7 +161,7 @@ function Quarry(C, P, { open, still }) {
       V3.set(c.x - CX, dug ? -Math.min(v[0], t) * S : 0, c.y - CY).project(cam);
       const x = (V3.x + 1) / 2 * W, y = (1 - V3.y) / 2 * H, R = c.r * px, me = i === city, named = R > (live && zoomed() ? 21 : 30) || me || i === hover, small = R < 8 && i !== hover && !me; spot[i] = [x, y];
       b.style.transform = `translate(${x.toFixed(1)}px,${y.toFixed(1)}px) translate(-50%,-50%)`;
-      b.style.fontSize = Math.max(13.5, Math.min(58, R * .62)) + 'px'; const st = dug && v[5] === 'S'; b.lastElementChild.hidden = !named && !st; b.lastElementChild.firstChild.hidden = !named;
+      b.style.fontSize = Math.max(14, Math.min(58, R * .62)) + 'px'; const st = dug && v[5] === 'S'; b.lastElementChild.hidden = !named && !st; b.lastElementChild.firstChild.hidden = !named;
       b.style.visibility = small || (city >= 0 && !me && (R < 40 || (wide && x < .46 * W))) || (me && live) || (dug && t < v[0] - .001) ? 'hidden' : 'visible'; });
   }
 

@@ -115,7 +115,7 @@ def totals_rows(c: dict, reports: str) -> list[dict]:
                  "Prototype, not legal or financial advice. Check with the city before relying on a figure.",
                  "Waits are medians of elapsed months, all sides included: they also hold the applicant's time, and cannot show who caused a "
                  "wait. Homes still waiting are in no median, so waits read shorter than the truth.",
-                 "City portal and state report (APR) figures are separate rows and are never blended. The state report is used only where "
+                 "City portal and state report (APR) figures are separate rows and are never averaged together. In Brea and Orange the portal wait for issued ends on the state report's permit date. The state report is used only where "
                  "there is no city portal figure."):
         add("about", "read first", source="Clear the Lot", status="note", caution=text)
     add("homes", "homes permitted", value=c["h"], unit="homes", period=reports)
@@ -123,8 +123,11 @@ def totals_rows(c: dict, reports: str) -> list[dict]:
         add("homes", "homes permitted", housing_type=t, value=n, unit="homes", period=reports)
     doubt = {1: "Doubtful: many records show both steps on one day or almost.", 2: "Doubtful: many dates fall after their report year.",
              4: "Doubtful: our file for this city stops on July 1, 2024."}
-    what = ("Planning application to planning approval.", "Permit application to building permit.",
-            "Building permit to finished home. Mostly construction time.")
+    begins = "From the day the city called the housing application complete to "
+    what = {False: ("Planning application to planning approval.", "Permit application to building permit.",
+                    "Building permit to the final date in the city portal. Mostly construction time."),
+            True: (begins + "planning approval.", begins + "the building permit. Can include planning approval, so do not compare it with a city portal figure.",
+                   "Building permit to the day the home was ready to live in. Mostly construction time.")}
     missing = any(t[2] == NOT_COLLECTED for t in c["t"])
     for i, (stage, w) in enumerate(zip(STAGES, c["w"])):
         none, state = w[0] is None, w[5] == "S"
@@ -135,7 +138,7 @@ def totals_rows(c: dict, reports: str) -> list[dict]:
             middle_half_high="NA" if none else na(w[2]), records=w[3], source="State report" if state else "City portal",
             status="not shown" if none else "doubtful" if w[4] else "preliminary" if w[3] < 20 else "shown",
             period="step finished 2023 to 2025" if state else "applications since 2023-01-01" if i < 2 else "permits issued since 2023-01-01",
-            caution=" ".join(filter(None, [what[i], why, early])))
+            caution=" ".join(filter(None, [what[state][i], why, early])))
     if "o" in c:
         add("wait", "still waiting", value=c["o"], unit="applications", source="City portal", caution="Open applications, in no median.")
     for t, med, lo, hi, n, label, compared in c["b"]:

@@ -135,3 +135,11 @@ def test_every_city_says_when_each_source_was_collected():
 
 def test_same_day_medians_stay_marked_doubtful():
     assert next(c for c in CITIES if c["n"] == "Cypress")["w"][0][4]
+
+
+@pytest.mark.parametrize("name, stage, says", [
+    ("Buena Park", "issued", "called the housing application complete"), ("Buena Park", "application", "called the housing application complete"),
+    ("Tustin", "issued", "Permit application to building permit."), ("Tustin", "finalized", "final date in the city portal")])
+def test_download_describes_the_clock_its_source_really_uses(name, stage, says):
+    row = next(r for r in build.totals_rows(city(name), "2018 to 2025") if r["section"] == "wait" and r["measure"] == stage)
+    assert says in row["caution"]

@@ -2,7 +2,7 @@ city,section,measure,housing_type,value,unit,middle_half_low,middle_half_high,re
 La Habra,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"City totals only. This file has no individual permits. NA means there is no figure, not zero."
 La Habra,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"Prototype, not legal or financial advice. Check with the city before relying on a figure."
 La Habra,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"Waits are medians of elapsed months, all sides included: they also hold the applicant's time, and cannot show who caused a wait. Homes still waiting are in no median, so waits read shorter than the truth."
-La Habra,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,City portal and state report (APR) figures are separate rows and are never blended. The state report is used only where there is no city portal figure.
+La Habra,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,City portal and state report (APR) figures are separate rows and are never averaged together. In Brea and Orange the portal wait for issued ends on the state report's permit date. The state report is used only where there is no city portal figure.
 La Habra,homes,homes permitted,all,452,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
 La Habra,homes,homes permitted,Backyard units,208,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
 La Habra,homes,homes permitted,Houses,28,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
@@ -12,7 +12,7 @@ La Habra,homes,homes permitted,5 or more units,69,homes,NA,NA,NA,State report,20
 La Habra,homes,homes permitted,Mobile homes,4,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
 La Habra,wait,application,all,NA,months,NA,NA,9,City portal,2026-12-14,not shown,applications since 2023-01-01,Planning application to planning approval. Too few usable dates to show a wait.
 La Habra,wait,issued,all,4.1,months,2.2,7.9,236,City portal,2026-12-14,shown,applications since 2023-01-01,Permit application to building permit.
-La Habra,wait,finalized,all,8.4,months,6.2,12.5,130,City portal,2026-12-14,shown,permits issued since 2023-01-01,Building permit to finished home. Mostly construction time.
+La Habra,wait,finalized,all,8.4,months,6.2,12.5,130,City portal,2026-12-14,shown,permits issued since 2023-01-01,Building permit to the final date in the city portal. Mostly construction time.
 La Habra,wait,still waiting,all,64,applications,NA,NA,NA,City portal,2026-12-14,shown,NA,"Open applications, in no median."
 La Habra,wait by type,issued,Backyard units,5.7,months,3.5,9.2,140,City portal,2026-12-14,shown,applications since 2023-01-01,none
 La Habra,wait by type,issued,Houses,3.7,months,0.6,4,94,City portal,2026-12-14,shown,applications since 2023-01-01,none

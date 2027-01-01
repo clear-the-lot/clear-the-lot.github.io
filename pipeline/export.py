@@ -112,6 +112,8 @@ def reporting() -> dict:
 
 
 def main() -> None:
+    if (str(city_waits.START.date()), city_waits.MIN_N) != ("2023-01-01", 10):
+        raise SystemExit("city_waits.py changed its start date or its minimum. Update the definitions at #how in site/index.html, then this line.")
     portal, state = pd.DataFrame(pdl.portal_waits()), pd.DataFrame(pdl.state_waits())
     permits, records, report = eda_outliers.load_permits(), pdl.state_records(), reporting()
     (OUT / "records").mkdir(parents=True, exist_ok=True)

@@ -7,37 +7,40 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%230d1117' d='M0 0h32v32H0z'/%3E%3Cpath fill='%237b4fc0' d='M3 7h26v5H3z'/%3E%3Cpath fill='%23bd98dd' d='M7 13h18v5H7z'/%3E%3Cpath fill='%23ffe2f6' d='M11 19h10v5H11z'/%3E%3C/svg%3E">
 <style>
 @font-face{font-family:Gabarito;src:url(vendor/gabarito.woff2) format('woff2');font-weight:400 700;font-display:swap}
-:root{color-scheme:dark;--page:#0d1117;--panel:#161b22;--line:#3d444d;--ink:#fff;--muted:#9198a1;--action:#fee391;--figure:#b48be6;--teal:#7ff0d8}
+:root{color-scheme:dark;--page:#0d1117;--panel:#161b22;--line:#3d444d;--ink:#fff;--muted:#9fa6b0;--action:#fee391;--figure:#b48be6;--teal:#7ff0d8;--soft:#c9ced6;
+ /* type: note, detail, text, lead */ --t1:14px;--t2:16px;--t3:18px;--t4:22px;--round:4px}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
-body{margin:0;background:var(--page);color:var(--ink);font:400 18px/1.45 Gabarito,system-ui,sans-serif;font-variant-numeric:lining-nums tabular-nums;overflow-x:clip}
+body{margin:0;background:var(--page);color:var(--ink);font:400 var(--t3)/1.45 Gabarito,system-ui,sans-serif;font-variant-numeric:lining-nums tabular-nums;overflow-x:clip}
 #map{position:fixed;inset:0;width:100%;height:100vh;height:100svh;transition:opacity .5s}
 main{position:relative;pointer-events:none}
 section{position:relative}
 .cap{position:sticky;top:0;height:100vh;height:100svh;width:38%;padding:0 0 0 max(4vw,24px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
 h1,h2{margin:0 0 .35em;font-weight:700;line-height:.94;letter-spacing:-.025em;text-wrap:balance}
 h1{font-size:clamp(46px,7.4vw,124px)}h2{font-size:clamp(34px,5vw,80px)}
-p{margin:0 0 .8em;max-width:34em}
-small,.src{font-size:13.5px;line-height:1.4;color:var(--muted)}
+p{margin:0 0 .8em;max-width:34em;text-wrap:pretty}.acts{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+small,.src{font-size:var(--t1);line-height:1.4;color:var(--muted)}
 .cap small{display:block;max-width:38em}
 a,button,select,input,summary{pointer-events:auto;font:inherit}
 a{color:var(--action)}
 :focus-visible{outline:3px solid var(--action);outline-offset:3px}
-.go{display:inline-block;min-height:44px;padding:9px 16px;border:1px solid var(--muted);border-radius:4px;color:var(--action);background:var(--page);text-decoration:none;font-weight:700;cursor:pointer}
-.go:hover,.go[aria-pressed=true]{background:var(--action);color:var(--page)}
+.go{display:inline-block;min-height:44px;padding:9px 16px;border:1px solid var(--muted);border-radius:var(--round);color:var(--action);background:var(--page);text-decoration:none;font-weight:700;cursor:pointer}
+.go.main{background:var(--action);border-color:var(--action);color:var(--page)}.go.main:hover{background:var(--ink);border-color:var(--ink)}
+.go:not(.main):hover{background:var(--action);color:var(--page)}
 #nav{position:fixed;z-index:3;right:0;top:50%;transform:translateY(-50%);display:grid}
-#nav a{position:relative;display:flex;align-items:center;justify-content:flex-end;gap:8px;height:44px;width:44px;padding-right:12px;font-size:13.5px;color:var(--ink);text-decoration:none;white-space:nowrap}
+#nav a{position:relative;display:flex;align-items:center;justify-content:flex-end;gap:8px;height:44px;width:44px;padding-right:12px;font-size:var(--t1);color:var(--ink);text-decoration:none;white-space:nowrap}
+#nav i{font-style:normal;color:var(--muted)}
 #nav a::after{content:'';flex:none;width:18px;height:8px;border:1.5px solid var(--action);transform:skewX(-35deg)}
 #nav a.on::after{background:var(--action)}
-#nav span{position:absolute;right:38px;background:var(--page);padding:2px 6px;visibility:hidden}#nav a:hover span,#nav a:focus span,#nav a.on span{visibility:visible}
+#nav span{position:absolute;right:38px;font-size:var(--t1);background:var(--page);padding:2px 6px;visibility:hidden}#nav a:hover span,#nav a:focus-visible span,#nav a.on span{visibility:visible}
 #clock{font-size:clamp(90px,15vw,250px);line-height:.8;font-weight:700;color:var(--figure);letter-spacing:-.04em;margin:0 0 4px -4px}
-#clock+b{font-size:20px;margin-bottom:14px}
-td button{background:none;border:0;padding:0;color:var(--action);min-height:28px;cursor:pointer;text-align:left}
+#clock+b{font-size:var(--t4);margin-bottom:14px}
+tbody button{background:none;border:0;padding:0;color:var(--action);min-height:44px;cursor:pointer;text-align:left}
 #led{list-style:none;margin:12px 0;padding:0;width:100%;max-width:440px;min-height:172px}
-#led li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 12px;padding:5px 0;border-top:1px solid var(--line);font-size:16px}
-#led li:first-child{font-size:22px;font-weight:700}#led small{grid-column:1/-1;font-weight:400}
-#tip{position:fixed;z-index:4;pointer-events:none;background:var(--page);border:1px solid var(--muted);border-radius:4px;padding:8px 11px;font-size:15px;line-height:1.35;max-width:270px}
-#tip[hidden]{display:none}#tip b{display:block;font-size:18px}
+#led li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 12px;padding:5px 0;border-top:1px solid var(--line);font-size:var(--t2)}
+#led li:first-child{font-size:var(--t4);font-weight:700}#led small{grid-column:1/-1;font-weight:400}
+#tip{position:fixed;z-index:4;pointer-events:none;background:var(--page);border:1px solid var(--muted);border-radius:var(--round);padding:8px 11px;font-size:var(--t2);line-height:1.35;max-width:270px}
+#tip[hidden]{display:none}#tip b{display:block;font-size:var(--t3)}
 .stop{border:0}.kind{display:flex;gap:8px;align-items:center;font-weight:700;margin-bottom:12px}
 svg.k{width:20px;height:20px;flex:none}
 /* the permit pits */
@@ -49,64 +52,72 @@ svg.k{width:20px;height:20px;flex:none}
 #scene::after{content:'';position:absolute;inset:0 auto 0 0;width:46%;background:linear-gradient(90deg,var(--page) 82%,transparent);pointer-events:none}
 #labels button{position:absolute;left:0;top:0;min-width:24px;min-height:24px;padding:0;background:none;border:0;color:var(--ink);line-height:.95;font-weight:700;text-align:center;white-space:nowrap;text-shadow:0 0 3px #0d1117,0 0 5px #0d1117,0 0 9px #0d1117,0 1px 14px #0d1117;pointer-events:none}
 .live #labels button{pointer-events:auto;cursor:pointer}
-#labels small{display:block;font-size:13.5px;line-height:1.15;font-weight:400;color:inherit}
+#labels small{display:block;font-size:var(--t1);line-height:1.15;font-weight:400;color:inherit}
 #labels small{pointer-events:none}
 #zoom{display:none;position:absolute;z-index:4;left:calc(46% + 8px);bottom:24px;gap:8px}.live #zoom{display:flex}
-#zoom button{min-width:48px;height:48px;padding:0 14px;border:1px solid var(--muted);border-radius:4px;background:var(--page);color:var(--action);font-weight:700;font-size:17px;cursor:pointer;touch-action:manipulation}
-#zin,#zout{font-size:26px!important;line-height:1;padding:0!important}#zoom button:hover:not(:disabled){background:var(--action);color:var(--page)}#zoom button:disabled{color:var(--muted);cursor:default}
+#zoom button{min-width:48px;height:48px;padding:0 14px;border:1px solid var(--muted);border-radius:var(--round);background:var(--page);color:var(--action);font-weight:700;font-size:var(--t3);cursor:pointer;touch-action:manipulation}
+#zin,#zout{font-size:var(--t4)!important;line-height:1;padding:0!important}#zoom button:hover:not(:disabled){background:var(--action);color:var(--page)}#zoom button:disabled{color:var(--muted);cursor:default}
 #scene.drag,#scene.drag *{cursor:grabbing!important}.tch{display:none}@media(hover:none){.tch{display:inline}.mse{display:none}}
-#labels .s{color:#d9dde3}#labels .v{color:#c3c8cf}
-#labels .un{display:inline-block;width:12px;height:12px;border:2px dashed #c3c8cf;background:#0d1117aa}
+#labels .s{color:var(--soft)}#labels .v{color:var(--soft)}
+#labels .un{display:inline-block;width:12px;height:12px;border:2px dashed var(--soft);background:#0d1117aa}
 .live #labels button:hover,#labels button:focus-visible{color:var(--action);z-index:3}
 #cities .cap{position:relative;height:auto;min-height:100vh;min-height:100svh;padding-block:56px 72px;justify-content:flex-start}
 #cities .cap>div{width:100%;max-width:500px;pointer-events:auto}
 #cities.one #lead{display:none}
 #cities label{display:block;font-weight:700;margin-bottom:6px}
-select{min-height:48px;width:100%;background:var(--page);color:var(--action);border:1px solid var(--muted);border-radius:4px;padding:0 10px}
+select{min-height:48px;width:100%;background:var(--page);color:var(--action);border:1px solid var(--muted);border-radius:var(--round);padding:0 10px}
 #tabs{display:flex;flex-wrap:wrap;gap:0 20px;margin:10px 0 8px}
 #tabs button,.txt{background:none;border:0;padding:0;min-height:44px;color:var(--action);cursor:pointer;border-bottom:3px solid transparent}
 #tabs [aria-pressed=true]{border-color:var(--action);font-weight:700}.txt{text-decoration:underline;text-underline-offset:4px}
-#key{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:7px;font-size:14.5px;line-height:1.3;color:#d5d9df}
+#key{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:7px;font-size:var(--t1);line-height:1.3;color:var(--soft)}
 #key li{display:grid;grid-template-columns:26px 1fr;gap:10px;align-items:center}#key i{height:14px}
 .big{font-weight:700;font-size:clamp(90px,11vw,170px);line-height:.84;letter-spacing:-.05em;color:var(--figure);margin:16px 0 8px}
-.big.u{font-size:44px;line-height:1;letter-spacing:-.02em;color:var(--ink)}.big span{display:block;font-size:22px;letter-spacing:0;line-height:1.35;color:var(--ink)}
-#city h2{font-size:clamp(34px,3.4vw,52px);margin-top:8px}#city h2:focus{outline:0}#city h3{font-size:22px;line-height:1.1;margin:36px 0 12px}
-.m{color:#a3aab4;font-size:15px}
-.tag{display:inline-block;font-size:14px;line-height:1.2;padding:2px 7px;margin-right:7px;background:#7b4fc0;color:#fff;border-radius:2px}.tag.S{background:#c3c8cf;color:#0d1117}
-.sizes{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:baseline}.sizes div{line-height:.9;font-weight:700;letter-spacing:-.03em}.sizes span{display:block;font-size:14.5px;font-weight:400;letter-spacing:0;line-height:1.35;color:#d5d9df}
+.big.u{font-size:44px;line-height:1;letter-spacing:-.02em;color:var(--ink)}.big span{display:block;font-size:var(--t4);letter-spacing:0;line-height:1.35;color:var(--ink)}
+#city h2{font-size:clamp(34px,3.4vw,52px);margin-top:8px}#city h2:focus{outline:0}#city h3{font-size:var(--t4);line-height:1.1;margin:36px 0 12px}
+.files{display:flex;flex-wrap:wrap;gap:4px 24px}.files a.dl{display:flex;gap:8px;width:auto;padding-right:8px}
+.m{color:var(--muted);font-size:var(--t2)}
+.tag{display:inline-block;font-size:var(--t1);line-height:1.2;padding:2px 7px;margin-right:7px;background:#7b4fc0;color:#fff;border-radius:var(--round)}.tag.S{background:var(--soft);color:#0d1117}
+.sizes{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:baseline}.sizes div{line-height:.9;font-weight:700;letter-spacing:-.03em}.sizes span{display:block;font-size:var(--t1);font-weight:400;letter-spacing:0;line-height:1.35;color:var(--soft)}
 .cuts{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:14px;width:100%;max-width:460px;margin:4px 0 12px}
-.cut{font-size:14px;line-height:1.3;display:flex;flex-direction:column}.cut>b{font-size:20px}
+.cut{font-size:var(--t1);line-height:1.3;display:flex;flex-direction:column}.cut>b{font-size:var(--t4)}
 .pit{border-top:2px solid var(--ink);position:relative;margin-top:8px}.pit i{display:block;margin:auto;border-bottom:1px solid var(--page)}
 .pit.no i{background:none!important;border:1px solid #bd98dd;border-top:0}.pit u{position:absolute;left:-5px;right:-5px;border-top:2px dashed var(--ink)}
-.waits{display:grid;gap:14px}.waits div{border-top:1px solid var(--line);padding-top:10px}.waits b{font-size:22px;float:right}
-.nt{list-style:none;padding:0;margin:0}.nt li{display:flex;gap:10px;font-size:16px;padding:6px 0}.nt b{display:block}
+.waits{display:grid;gap:14px}.waits div{border-top:1px solid var(--line);padding-top:10px}.waits b{font-size:var(--t4);float:right}
+.nt{list-style:none;padding:0;margin:0}.nt li{display:flex;gap:10px;font-size:var(--t2);padding:6px 0}.nt b{display:block}
 footer{position:relative;z-index:5;background:var(--page);border-top:1px solid var(--line);padding:48px max(4vw,24px) 80px}
-footer h2{font-size:34px}footer section{margin-top:40px}footer section p{max-width:38em}.scroll{overflow-x:auto}#tb td:first-child,thead th:first-child{position:sticky;left:0;background:var(--page);z-index:1}#tb .dl{display:grid;margin-left:-10px;place-items:center;width:44px;height:44px;padding:0;border-radius:4px}#tb .dl svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}#tb .dl:hover{background:var(--action);color:var(--page)}#tb small{display:block}table{border-collapse:collapse;font-size:15px;width:100%;min-width:640px}th,td{text-align:left;padding:7px 14px 7px 0;border-bottom:1px solid var(--line)}
+footer h2{font-size:34px}footer h3{font-size:var(--t4);line-height:1.15;margin:0 0 8px}footer section{margin-top:64px}footer h4{font-size:var(--t3);line-height:1.2;margin:0 0 8px}footer p{max-width:38em}footer small{font-size:var(--t1)}
+.skip{position:absolute;left:-999px;z-index:20}.skip:focus{position:fixed;left:16px;top:16px}
+/* three waits side by side on the same grid lines, one under another on a phone */
+#how{margin-top:40px}#how .three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 32px;margin:24px 0 32px}
+#how article{border-top:3px solid var(--figure);padding-top:16px;scroll-margin-top:24px}#how article:target{background:var(--panel);box-shadow:0 0 0 16px var(--panel)}
+#how dl{margin:0;font-size:var(--t2)}#how dt{font-weight:700;margin-top:12px}#how dd{margin:0}#how ul{margin:8px 0 16px;padding-left:20px;max-width:40em}#how li{margin-bottom:8px}
+#how .tag{margin:0}.scroll{overflow-x:auto}#tb th,thead th:first-child{position:sticky;left:0;background:var(--page);z-index:1}#tb .dl{margin-left:-10px}.dl{display:grid;place-items:center;width:44px;height:44px;padding:0;border-radius:var(--round)}.dl svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.dl:hover{background:var(--action);color:var(--page)}#tb small{display:block}table{border-collapse:collapse;font-size:var(--t2);width:100%;min-width:760px}#tb th{font-weight:400}#marks{margin:8px 0 16px}#tb td:last-child,thead th:last-child{padding-left:24px}thead a{display:inline-block;min-height:44px}thead th{vertical-align:top}.n{text-align:right!important}th,td{text-align:left;padding:7px 14px 7px 0;border-bottom:1px solid var(--line)}
 summary{cursor:pointer;color:var(--action);min-height:44px;padding-top:9px;font-weight:700}
 @media(max-width:899px){
- body{font-size:16px}
+ body{font-size:var(--t2)}
  .cap{width:100%;justify-content:flex-end;padding:0 20px}
- .cap>div{background:var(--page);width:calc(100% + 40px);margin:0 -20px;padding:14px 58px 18px 20px;min-height:42svh}
+ .cap>div{background:var(--page);width:calc(100% + 40px);margin:0 -20px;padding:16px 60px 16px 20px;min-height:42svh}
  h1{font-size:44px}h2{font-size:32px}p{margin-bottom:.6em}
  #clock{font-size:92px;float:left;margin-right:14px}#clock~p{clear:both}#clock+b{display:block;padding-top:22px;margin-bottom:22px}
- #led{clear:both;min-height:112px;margin:4px 0}#led li:nth-child(n+3){display:none}#led li:first-child{font-size:18px}
+ #led{clear:both;min-height:112px;margin:4px 0}#led li:nth-child(n+3){display:none}#led li:first-child{font-size:var(--t3)}
  #scene{height:56vh;height:56svh}#scene::after{display:none}
  #zoom{left:14px;bottom:12px}
  #cities .cap{padding-block:56svh 0}#cities .cap>div{max-width:none;padding-right:20px;padding-bottom:40px}#cities.one #intro2{display:none}
- .cuts{margin:0 0 8px}#tabs{gap:0 15px;font-size:15.5px}
- #nav{top:27%}#nav a{height:34px}#nav a.on span{visibility:hidden}#nav a:focus-visible span{visibility:visible}
+ .cuts{margin:0 0 8px}#tabs{gap:0 15px;font-size:var(--t2)}
+ #nav{top:28%}#nav a{position:static}#nav span{right:12px;top:-26px}#nav a[href="#cities"].on span{visibility:hidden}#how .three{grid-template-columns:1fr}#how article:target{box-shadow:0 0 0 12px var(--panel)}
 }
  #failed{position:fixed;inset:0 0 auto;z-index:20;margin:0;padding:16px 24px;background:#ffe2f6;color:#0d1117;font-weight:700}
 </style></head><body>
+<a class="go skip" href="#table">Skip to the table</a>
 <canvas id="map" role="img" aria-label="Map of Orange County cities. The same figures are in the table at the end of the page."></canvas>
-<div id="scene"><div id="labels" inert></div><div id="zoom" role="group" aria-label="Zoom the map"><button type="button" id="zin" aria-label="Zoom in">+</button><button type="button" id="zout" aria-label="Zoom out">−</button><button type="button" id="zall" hidden>Whole county</button></div></div>
+<div id="scene" role="region" aria-label="3D map of the waits. The same figures are in the table at the end of the page."><div id="labels" inert></div><div id="zoom" role="group" aria-label="Zoom the map"><button type="button" id="zin" aria-label="Zoom in">+</button><button type="button" id="zout" aria-label="Zoom out">−</button><button type="button" id="zall" hidden>Whole county</button></div></div>
 <nav id="nav" aria-label="Layers"></nav>
 <div id="tip" hidden></div>
 <main>
 <section id="top" data-s="hero" style="height:150vh"><div class="cap"><div>
 <h1>Scroll to wait</h1>
 <p>Orange County’s housing permits, taken apart sheet by sheet. Keep scrolling and we put them back, one layer at a time.</p>
-<a class="go" href="#homes">Start with the homes</a> <a class="go" href="#cities">Find your city</a>
+<div class="acts"><a class="go main" href="#homes">Start with the homes</a><a class="go" href="#cities">Find your city</a></div>
 <p style="margin-top:14px"><small>Clear the Lot, a prototype. Portal records collected <span data-fact="portal-first">November 10, 2026</span> to <span data-fact="portal-last">December 30, 2026</span>. Not legal or financial advice.</small></p></div></div></section>
 
 <section id="homes" data-s="homes" style="height:230vh"><div class="cap"><div>
@@ -161,24 +172,67 @@ summary{cursor:pointer;color:var(--action);min-height:44px;padding-top:9px;font-
 <div id="intro2"><h2>Climb into your city</h2><p>This is the ground you just dug. Find a city by name, or tap its pit. <span class="tch">Pinch to zoom in, then drag to look around.</span><span class="mse">Hold Ctrl and scroll to zoom in, then drag to look around.</span></p></div>
 <label for="find">Find your city</label><select id="find"><option value="-1">All of Orange County</option></select>
 <div id="tabs" role="group" aria-label="What to show"></div>
-<div id="lead"><p id="say" aria-live="polite"></p><ul id="key"></ul></div>
+<div id="lead"><p id="say" aria-live="polite"></p><p><a href="#how">How we define each wait</a></p><ul id="key"></ul></div>
 <div id="city" hidden></div></div></div></section>
 </main>
-<footer><h2>The same thing, flat</h2>
+<footer><h2 id="table" tabindex="-1">The same thing, flat</h2>
 <p>Every number on the map, for readers who would rather not scroll through a county. A deep pit is elapsed time, not blame: the dates show when a step ended, not whose turn it was.</p>
 <p id="updated"><b>Last updated.</b> The state report comes out once a year; our copy is from <span data-fact="state-date">November 7, 2026</span> and covers 2018 to 2025. City portal records are collected city by city, and each date is in the table.</p>
-<p>Each city has two spreadsheet files (CSV). <b>City totals</b> holds the figures on this page, where each one comes from and what to watch out for.</p>
-<p><b>State permit records</b> lists the entries the city reported to the state, 2018 to 2025. It is not portal data, and it has no application dates, addresses or permit numbers. One project can fill several rows and appear in several years, so do not count rows. To match the homes in this table, add up <i>units_permitted</i> only where the permit year matches the report year. Source: <a href="https://data.ca.gov/dataset/housing-element-annual-progress-report-apr-data-by-jurisdiction-and-year" target="_blank" rel="noopener">the state's open data site</a>, free to reuse (CC0), downloaded <span data-fact="state-date">November 7, 2026</span>.</p>
-<details open><summary>The table</summary><div class="scroll"><table><thead><tr><th>City</th><th>City totals</th><th>State permit records</th><th>Homes, 2018 to 2025</th><th>Backyard-unit permits on file</th><th>Application, months</th><th>Issued, months</th><th>Finalized, months</th><th>Portal records collected</th></tr></thead><tbody id="tb"></tbody></table></div></details>
-<p><small>Waits: city permit portals, or the state report (APR) where marked, for applications since 2023, medians, all housing types. The two are never blended. State waits come from permits issued 2023 to 2025. ! means doubtful. ~ means 10 to 19 records. Homes still waiting are in no median, so waits read shorter than the truth. Homes and reporting: state APR through December 31, 2025. City outlines: Overture Maps, © OpenStreetMap contributors and others.</small></p>
+<p>Each city has two spreadsheet files (CSV). <b>City totals</b> holds the figures on this page, where each one comes from and what to watch out for. <b>State permit records</b> lists the entries the city reported to the state.</p>
+<details><summary>Before you use the state permit records</summary>
+<p>They cover 2018 to 2025. They are not portal data, and they have no application dates, addresses or permit numbers.</p>
+<p><b>Do not count rows.</b> One project can fill several rows and appear in several years. To match the homes in this table, add up <i>units_permitted</i> only where the permit year matches the report year.</p>
+<p>Source: <a href="https://data.ca.gov/dataset/housing-element-annual-progress-report-apr-data-by-jurisdiction-and-year" target="_blank" rel="noopener">the state's open data site</a>, free to reuse (CC0), downloaded <span data-fact="state-date">November 7, 2026</span>.</p></details>
+<details open><summary>The table</summary><p id="marks" class="m">“state” marks a figure from the state report; the rest are from the city’s portal. ! means doubtful. ~ means 10 to 19 records.</p><div class="scroll" role="region" aria-label="Table of every city" aria-describedby="marks" tabindex="0"><table><thead><tr><th scope="col">City</th><th scope="col">City totals</th><th scope="col">State permit records</th><th scope="col" class="n">Homes, 2018 to 2025</th><th scope="col" class="n">Backyard-unit permits on file</th><th scope="col" class="n"><a href="#how-application">Application, months</a></th><th scope="col" class="n"><a href="#how-issued">Issued, months</a></th><th scope="col" class="n"><a href="#how-finalized">Finalized, months</a></th><th scope="col">Portal records collected</th></tr></thead><tbody id="tb"></tbody></table></div></details>
+<p><small>Homes and backyard-unit figures: state report through December 31, 2025. City outlines: Overture Maps, © OpenStreetMap contributors and others.</small></p>
 <section id="about"><h2>About</h2>
 <p data-credit></p>
 <p>It measures how long homes wait at each step, so cities, builders and nonprofits can see where the time goes. A long wait does not prove a city caused it: plans also wait on the applicant, and these dates cannot tell the two apart.</p>
 <p>This is a prototype, not legal, financial or lending advice. Check with the city before relying on a figure.</p>
-<p>We publish city totals and the state's own permit records. We do not publish records from city portals, and no file here holds an address, parcel number, permit number or name.</p></section>
+<p>We publish city totals and the state's own permit records. We do not publish records from city portals, and no file here holds an address, parcel number, permit number or name.</p>
+<div id="how"><h3>How we define the three waits</h3>
+<p>Each wait is the number of months between two dates on a record. The city portal comes first. We use the state report only where we have no portal figure, and we never average the two together, because <b>their clocks can start on different days</b>. In Brea and Orange, the portal figure for Issued borrows its end date from the state report.</p>
+<div class="three">
+<article id="how-application"><h4>Application, months</h4><p>How long until planning says yes.</p><dl>
+<dt><span class="tag">City portal</span></dt><dd><b>Starts</b> the day the planning application was filed. <b>Ends</b> the day the portal shows it completed, for applications that were approved.</dd>
+<dt><span class="tag S">State report</span></dt><dd><b>Starts</b> the day the housing application was submitted or, if it was incomplete, the day the city called it complete. <b>Ends</b> at planning approval. Time spent completing an application is not counted.</dd>
+<dt>Can include</dt><dd>City review, hearings, and time the applicant spends answering comments. Many homes skip this step.</dd></dl></article>
+<article id="how-issued"><h4>Issued, months</h4><p>How long until a building permit is in hand.</p><dl>
+<dt><span class="tag">City portal</span></dt><dd><b>Starts</b> the day the building permit was applied for. <b>Ends</b> the day it was issued.</dd>
+<dt><span class="tag S">State report</span></dt><dd><b>Starts</b> with the housing application, as in the first column, because the state does not collect the permit application date. <b>Ends</b> the day the permit was issued. It can include planning approval, so do not compare it with a portal figure.</dd>
+<dt>Can include</dt><dd>City plan review, and time the applicant spends fixing plans, paying fees or arranging money.</dd></dl></article>
+<article id="how-finalized"><h4>Finalized, months</h4><p>How long until the home is finished.</p><dl>
+<dt><span class="tag">City portal</span></dt><dd><b>Starts</b> the day the permit was issued. <b>Ends</b> on the final date in the portal, usually the final inspection.</dd>
+<dt><span class="tag S">State report</span></dt><dd><b>Starts</b> the day the permit was issued. <b>Ends</b> at the certificate of occupancy or other proof the home is ready, such as a final inspection.</dd>
+<dt>Can include</dt><dd>Mostly construction, plus waiting for inspections.</dd></dl></article>
+</div>
+<h4>The same for all three</h4>
+<ul>
+<li><b>The number is a median:</b> half of the records took less time and half took more. “Middle half” leaves out the fastest and slowest quarter.</li>
+<li><b>It counts everyone’s time.</b> The dates cannot separate the city’s time from the applicant’s, so a long wait does not show that a city was slow.</li>
+<li><b>Only finished steps count.</b> Homes still waiting are in no median, so the waits read shorter than the truth.</li>
+<li><b>Which homes:</b> new homes of every type and backyard units. Not remodels, additions or repairs. In the portals we choose by the city’s own permit type. Planning applications count when the same property also has a new-home record.</li>
+<li><b>Which years:</b> portal applications filed since January 1, 2023, or permits issued since then for Finalized. State figures use steps finished from 2023 to 2025, whenever they started.</li>
+<li><b>What we leave out:</b> records missing either date, and records whose end comes before their start. With under 10 records we show no median.</li>
+<li><b>One month</b> is 30.4 days. State records are joined into projects by parcel number, one wait per project.</li>
+</ul>
+<p>The 2023 start, the limit of 10 and the choice of permit types are our assumptions, not a city’s or the state’s.</p>
+<details><summary>Cities whose dates work differently</summary>
+<ul>
+<li><b>Irvine:</b> Issued starts at plan check, not at application. We know it for 331 of 2,428 issued permits.</li>
+<li><b>Costa Mesa:</b> Issued starts at the application record we could link to the permit. Permits with no link have no wait.</li>
+<li><b>Garden Grove:</b> Issued starts when the record was created, which may not be the day someone applied.</li>
+<li><b>Brea and Orange:</b> Issued starts in the city portal and ends on the permit date in the state report. We join the two because Brea’s portal shows no issue date and Orange’s seems to show an earlier step.</li>
+<li><b>Huntington Beach:</b> only permits we could match to the state report.</li>
+<li><b>Anaheim:</b> the portal gives an application date for only about half of its permits, and only those count in Issued.</li>
+<li><b>Santa Ana:</b> files the city released. They stop on July 1, 2024 and hold only issued permits, so waits read short.</li>
+<li><b>Seal Beach:</b> Application seems to end when staff closed the record, not on the decision day. In 11 cases we checked, the median gap was 21 days.</li>
+<li><b>San Juan Capistrano:</b> we leave out its approval dates, which look like placeholders.</li>
+</ul></details>
+<p><small>State definitions: <a href="https://www.hcd.ca.gov/sites/default/files/docs/planning-and-community/housing-element/2026-apr-instructions.pdf" target="_blank" rel="noopener">2026 Annual Progress Report instructions</a>, California Department of Housing and Community Development, definitions 4 and 6 and Table A field 4, checked January 1, 2027. What each city means by its portal dates is our reading. If yours is wrong, please tell us.</small></p></div></section>
 <section id="corrections" hidden><h2>Spotted a mistake?</h2>
 <p>If you work for a city and a figure looks wrong, please tell us. Name the city, the figure, and what it should be or where the right number is.</p>
-<p><a class="go" id="form" hidden target="_blank" rel="noopener">Send a correction</a> <a class="go" id="issues" hidden target="_blank" rel="noopener">See corrections so far</a></p>
+<div class="acts"><a class="go main" id="form" hidden target="_blank" rel="noopener">Send a correction</a><a class="go" id="issues" hidden target="_blank" rel="noopener">See corrections so far</a></div>
 <p><small>The form needs no account. Your name and email stay private. We post the correction and what we changed, never who sent it.</small></p></section>
 <p id="counts" hidden><small>We count visits and downloads with <a href="https://www.goatcounter.com/" target="_blank" rel="noopener">GoatCounter</a>. It uses no cookies.</small></p>
 <p id="credit"><small data-credit></small></p></footer>

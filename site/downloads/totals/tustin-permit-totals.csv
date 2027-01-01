@@ -2,7 +2,7 @@ city,section,measure,housing_type,value,unit,middle_half_low,middle_half_high,re
 Tustin,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"City totals only. This file has no individual permits. NA means there is no figure, not zero."
 Tustin,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"Prototype, not legal or financial advice. Check with the city before relying on a figure."
 Tustin,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"Waits are medians of elapsed months, all sides included: they also hold the applicant's time, and cannot show who caused a wait. Homes still waiting are in no median, so waits read shorter than the truth."
-Tustin,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,City portal and state report (APR) figures are separate rows and are never blended. The state report is used only where there is no city portal figure.
+Tustin,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,City portal and state report (APR) figures are separate rows and are never averaged together. In Brea and Orange the portal wait for issued ends on the state report's permit date. The state report is used only where there is no city portal figure.
 Tustin,homes,homes permitted,all,903,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
 Tustin,homes,homes permitted,Backyard units,79,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
 Tustin,homes,homes permitted,Houses,173,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
@@ -11,7 +11,7 @@ Tustin,homes,homes permitted,2 to 4 units,12,homes,NA,NA,NA,State report,2026-11
 Tustin,homes,homes permitted,5 or more units,443,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
 Tustin,wait,application,all,3.6,months,0.4,5,16,City portal,2026-12-14,preliminary,applications since 2023-01-01,Planning application to planning approval. Preliminary: under 20 records.
 Tustin,wait,issued,all,9.8,months,7.2,11.4,144,City portal,2026-12-14,shown,applications since 2023-01-01,Permit application to building permit.
-Tustin,wait,finalized,all,8.9,months,8.3,11.3,101,City portal,2026-12-14,shown,permits issued since 2023-01-01,Building permit to finished home. Mostly construction time.
+Tustin,wait,finalized,all,8.9,months,8.3,11.3,101,City portal,2026-12-14,shown,permits issued since 2023-01-01,Building permit to the final date in the city portal. Mostly construction time.
 Tustin,wait,still waiting,all,96,applications,NA,NA,NA,City portal,2026-12-14,shown,NA,"Open applications, in no median."
 Tustin,wait by type,issued,Multi-family,9.5,months,8.8,9.8,52,City portal,2026-12-14,shown,applications since 2023-01-01,none
 Tustin,wait by type,issued,Type not named,9.9,months,5.5,14,90,City portal,2026-12-14,not compared,applications since 2023-01-01,"Not compared: few permits, one batch, or type unclear."

@@ -2,14 +2,14 @@ city,section,measure,housing_type,value,unit,middle_half_low,middle_half_high,re
 Seal Beach,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"City totals only. This file has no individual permits. NA means there is no figure, not zero."
 Seal Beach,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"Prototype, not legal or financial advice. Check with the city before relying on a figure."
 Seal Beach,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"Waits are medians of elapsed months, all sides included: they also hold the applicant's time, and cannot show who caused a wait. Homes still waiting are in no median, so waits read shorter than the truth."
-Seal Beach,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,City portal and state report (APR) figures are separate rows and are never blended. The state report is used only where there is no city portal figure.
+Seal Beach,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,City portal and state report (APR) figures are separate rows and are never averaged together. In Brea and Orange the portal wait for issued ends on the state report's permit date. The state report is used only where there is no city portal figure.
 Seal Beach,homes,homes permitted,all,66,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
 Seal Beach,homes,homes permitted,Backyard units,11,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
 Seal Beach,homes,homes permitted,Houses,51,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
 Seal Beach,homes,homes permitted,2 to 4 units,4,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
 Seal Beach,wait,application,all,3.1,months,1.9,4.6,22,City portal,2026-11-20,shown,applications since 2023-01-01,Planning application to planning approval.
 Seal Beach,wait,issued,all,4.9,months,2.2,8.7,34,City portal,2026-11-20,shown,applications since 2023-01-01,Permit application to building permit.
-Seal Beach,wait,finalized,all,7.2,months,5.1,13.9,15,City portal,2026-11-20,preliminary,permits issued since 2023-01-01,Building permit to finished home. Mostly construction time. Preliminary: under 20 records.
+Seal Beach,wait,finalized,all,7.2,months,5.1,13.9,15,City portal,2026-11-20,preliminary,permits issued since 2023-01-01,Building permit to the final date in the city portal. Mostly construction time. Preliminary: under 20 records.
 Seal Beach,wait,still waiting,all,13,applications,NA,NA,NA,City portal,2026-11-20,shown,NA,"Open applications, in no median."
 Seal Beach,wait by type,issued,Backyard units,4.7,months,3.4,8.4,20,City portal,2026-11-20,not compared,applications since 2023-01-01,"Not compared: few permits, one batch, or type unclear."
 Seal Beach,wait by type,issued,Other new homes,7.2,months,0,9.2,14,City portal,2026-11-20,not compared,applications since 2023-01-01,"Not compared: few permits, one batch, or type unclear."

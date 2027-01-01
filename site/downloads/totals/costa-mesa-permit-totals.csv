@@ -2,7 +2,7 @@ city,section,measure,housing_type,value,unit,middle_half_low,middle_half_high,re
 Costa Mesa,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"City totals only. This file has no individual permits. NA means there is no figure, not zero."
 Costa Mesa,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"Prototype, not legal or financial advice. Check with the city before relying on a figure."
 Costa Mesa,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"Waits are medians of elapsed months, all sides included: they also hold the applicant's time, and cannot show who caused a wait. Homes still waiting are in no median, so waits read shorter than the truth."
-Costa Mesa,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,City portal and state report (APR) figures are separate rows and are never blended. The state report is used only where there is no city portal figure.
+Costa Mesa,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,City portal and state report (APR) figures are separate rows and are never averaged together. In Brea and Orange the portal wait for issued ends on the state report's permit date. The state report is used only where there is no city portal figure.
 Costa Mesa,homes,homes permitted,all,1290,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
 Costa Mesa,homes,homes permitted,Backyard units,403,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
 Costa Mesa,homes,homes permitted,Houses,339,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
@@ -11,7 +11,7 @@ Costa Mesa,homes,homes permitted,2 to 4 units,6,homes,NA,NA,NA,State report,2026
 Costa Mesa,homes,homes permitted,5 or more units,476,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
 Costa Mesa,wait,application,all,6,months,3.6,15.2,43,City portal,2026-12-15,shown,applications since 2023-01-01,Planning application to planning approval.
 Costa Mesa,wait,issued,all,9.2,months,6.6,13.3,157,City portal,2026-12-15,shown,applications since 2023-01-01,Permit application to building permit.
-Costa Mesa,wait,finalized,all,13.5,months,9.9,17.5,108,City portal,2026-12-15,shown,permits issued since 2023-01-01,Building permit to finished home. Mostly construction time.
+Costa Mesa,wait,finalized,all,13.5,months,9.9,17.5,108,City portal,2026-12-15,shown,permits issued since 2023-01-01,Building permit to the final date in the city portal. Mostly construction time.
 Costa Mesa,wait,still waiting,all,31,applications,NA,NA,NA,City portal,2026-12-15,shown,NA,"Open applications, in no median."
 Costa Mesa,wait by type,issued,Backyard units,8.7,months,6.5,13,121,City portal,2026-12-15,shown,applications since 2023-01-01,none
 Costa Mesa,wait by type,issued,Houses,10.3,months,8.6,13.7,34,City portal,2026-12-15,shown,applications since 2023-01-01,none

@@ -2,16 +2,16 @@ city,section,measure,housing_type,value,unit,middle_half_low,middle_half_high,re
 Laguna Niguel,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"City totals only. This file has no individual permits. NA means there is no figure, not zero."
 Laguna Niguel,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"Prototype, not legal or financial advice. Check with the city before relying on a figure."
 Laguna Niguel,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"Waits are medians of elapsed months, all sides included: they also hold the applicant's time, and cannot show who caused a wait. Homes still waiting are in no median, so waits read shorter than the truth."
-Laguna Niguel,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,City portal and state report (APR) figures are separate rows and are never blended. The state report is used only where there is no city portal figure.
+Laguna Niguel,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,City portal and state report (APR) figures are separate rows and are never averaged together. In Brea and Orange the portal wait for issued ends on the state report's permit date. The state report is used only where there is no city portal figure.
 Laguna Niguel,homes,homes permitted,all,878,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
 Laguna Niguel,homes,homes permitted,Backyard units,56,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
 Laguna Niguel,homes,homes permitted,Houses,20,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
 Laguna Niguel,homes,homes permitted,Attached houses,2,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
 Laguna Niguel,homes,homes permitted,5 or more units,608,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
 Laguna Niguel,homes,homes permitted,Mobile homes,192,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
-Laguna Niguel,wait,application,all,NA,months,NA,NA,9,State report,2026-11-07,not shown,step finished 2023 to 2025,Planning application to planning approval. Too few usable dates to show a wait.
+Laguna Niguel,wait,application,all,NA,months,NA,NA,9,State report,2026-11-07,not shown,step finished 2023 to 2025,From the day the city called the housing application complete to planning approval. Too few usable dates to show a wait.
 Laguna Niguel,wait,issued,all,2,months,0.4,4.5,68,City portal,2026-12-14,shown,applications since 2023-01-01,Permit application to building permit.
-Laguna Niguel,wait,finalized,all,12.6,months,7,18.2,40,City portal,2026-12-14,shown,permits issued since 2023-01-01,Building permit to finished home. Mostly construction time.
+Laguna Niguel,wait,finalized,all,12.6,months,7,18.2,40,City portal,2026-12-14,shown,permits issued since 2023-01-01,Building permit to the final date in the city portal. Mostly construction time.
 Laguna Niguel,wait,still waiting,all,18,applications,NA,NA,NA,City portal,2026-12-14,shown,NA,"Open applications, in no median."
 Laguna Niguel,wait by type,issued,Backyard units,1.9,months,0.4,3.5,39,City portal,2026-12-14,shown,applications since 2023-01-01,none
 Laguna Niguel,wait by type,issued,Houses,4.2,months,2.7,5.2,18,City portal,2026-12-14,not compared,applications since 2023-01-01,"Not compared: few permits, one batch, or type unclear."

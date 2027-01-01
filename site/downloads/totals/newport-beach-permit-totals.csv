@@ -2,15 +2,15 @@ city,section,measure,housing_type,value,unit,middle_half_low,middle_half_high,re
 Newport Beach,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"City totals only. This file has no individual permits. NA means there is no figure, not zero."
 Newport Beach,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"Prototype, not legal or financial advice. Check with the city before relying on a figure."
 Newport Beach,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,"Waits are medians of elapsed months, all sides included: they also hold the applicant's time, and cannot show who caused a wait. Homes still waiting are in no median, so waits read shorter than the truth."
-Newport Beach,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,City portal and state report (APR) figures are separate rows and are never blended. The state report is used only where there is no city portal figure.
+Newport Beach,about,read first,all,NA,NA,NA,NA,NA,Clear the Lot,NA,note,NA,City portal and state report (APR) figures are separate rows and are never averaged together. In Brea and Orange the portal wait for issued ends on the state report's permit date. The state report is used only where there is no city portal figure.
 Newport Beach,homes,homes permitted,all,552,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
 Newport Beach,homes,homes permitted,Backyard units,249,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
 Newport Beach,homes,homes permitted,Houses,3,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
 Newport Beach,homes,homes permitted,2 to 4 units,45,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
 Newport Beach,homes,homes permitted,5 or more units,255,homes,NA,NA,NA,State report,2026-11-07,shown,2018 to 2025,none
-Newport Beach,wait,application,all,NA,months,NA,NA,3,State report,2026-11-07,not shown,step finished 2023 to 2025,Planning application to planning approval. Too few usable dates to show a wait.
+Newport Beach,wait,application,all,NA,months,NA,NA,3,State report,2026-11-07,not shown,step finished 2023 to 2025,From the day the city called the housing application complete to planning approval. Too few usable dates to show a wait.
 Newport Beach,wait,issued,all,5.3,months,3.3,8.1,569,City portal,2026-12-28,shown,applications since 2023-01-01,Permit application to building permit.
-Newport Beach,wait,finalized,all,16.7,months,9.9,21.8,319,City portal,2026-12-28,shown,permits issued since 2023-01-01,Building permit to finished home. Mostly construction time.
+Newport Beach,wait,finalized,all,16.7,months,9.9,21.8,319,City portal,2026-12-28,shown,permits issued since 2023-01-01,Building permit to the final date in the city portal. Mostly construction time.
 Newport Beach,wait,still waiting,all,264,applications,NA,NA,NA,City portal,2026-12-28,shown,NA,"Open applications, in no median."
 Newport Beach,wait by type,issued,Backyard units,4.7,months,2.3,8.6,118,City portal,2026-12-28,shown,applications since 2023-01-01,none
 Newport Beach,wait by type,issued,Other new homes,5.3,months,3.5,8,451,City portal,2026-12-28,shown,applications since 2023-01-01,none

@@ -151,3 +151,79 @@ def test_visitor_is_told_when_the_figures_do_not_load(chrome, plain, name):
     page.wait_for_selector("#failed", timeout=10000)
     assert "did not load" in page.inner_text("#failed")
     page.close()
+
+
+# ---------- what the three waits mean ----------
+def test_each_wait_column_links_to_its_definition(chrome, plain):
+    page = visit(chrome, plain)
+    for name in ("application", "issued", "finalized"):
+        assert page.get_attribute(f"thead a[href='#how-{name}']", "href")
+        text = page.inner_text(f"#how-{name}")
+        for part in ("Starts", "Ends", "State report", "City portal"):
+            assert part in text, f"{name} does not say {part}"
+    how = page.inner_text("#how")
+    for part in ("median", "January 1, 2023", "under 10", "still waiting", "applicant", "assumption"):
+        assert part.lower() in how.lower(), part
+    page.close()
+
+
+def test_state_figures_are_never_described_with_the_portal_clock(chrome, plain):
+    page = visit(chrome, plain)
+    page.select_option("#find", label="Buena Park")       # Issued comes from the state report
+    assert "called the housing application complete" in page.inner_text("#city")
+    page.select_option("#find", label="Tustin")           # Issued comes from the city portal
+    assert "From permit application to building permit" in page.inner_text("#city .clock")
+    page.close()
+
+
+# ---------- design rules, checked on the page itself ----------
+AUDIT = r"""() => {
+  const lum = c => { const a = c.map(v => { v /= 255; return v <= .04045 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4; }); return .2126 * a[0] + .7152 * a[1] + .0722 * a[2]; };
+  const rgb = s => (s.match(/[\d.]+/g) || []).map(Number), seen = e => { const r = e.getBoundingClientRect(); return r.width > 0 && r.height > 0 && getComputedStyle(e).visibility !== 'hidden'; };
+  const back = e => { for (; e; e = e.parentElement) { const c = rgb(getComputedStyle(e).backgroundColor); if (c.length === 3 || c[3] > .9) return c.slice(0, 3); } return [13, 17, 23]; };
+  const out = { contrast: [], small: [], sizes: new Set(), sideways: document.documentElement.scrollWidth > innerWidth, nameless: [] };
+  const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+  while (w.nextNode()) { const e = w.currentNode.parentElement; if (!w.currentNode.data.trim() || e.closest('script,style,noscript,option,#labels,.sizes') || !seen(e)) continue;
+    const s = getComputedStyle(e), L = [lum(rgb(s.color)), lum(back(e))].sort((a, b) => b - a);
+    if ((L[0] + .05) / (L[1] + .05) < 4.5) out.contrast.push(w.currentNode.data.trim().slice(0, 40)); if (!e.closest('h1,h2,.big,#clock')) out.sizes.add(s.fontSize); }
+  for (const e of document.querySelectorAll('a,button,select,summary')) { if (!seen(e) || e.closest('#labels')) continue; const r = e.getBoundingClientRect(), inline = e.closest('p,dd,li.in') && !e.matches('.go');
+    if (!inline && (r.height < 43.5 || r.width < 24)) out.small.push((e.id || e.textContent.trim().slice(0, 20) || e.className) + ' ' + r.width.toFixed(0) + 'x' + r.height.toFixed(0)); }
+  out.cut = [...document.querySelectorAll('main p,footer p,footer li,footer dd,footer h2,footer h3,footer h4,#city p')].filter(e => seen(e) && (e.getBoundingClientRect().right > innerWidth + 1)).map(e => e.textContent.slice(0, 30));
+  out.sizes = [...out.sizes]; return out; }"""
+
+
+@pytest.mark.parametrize("size", [(1440, 900), (390, 844), (320, 640)])
+def test_contrast_tap_size_type_sizes_and_width(chrome, plain, size):
+    page = visit(chrome, plain, viewport={"width": size[0], "height": size[1]})
+    page.select_option("#find", label="Irvine")
+    found = page.evaluate(AUDIT)
+    assert found["cut"] == [] and found["contrast"] == [] and found["small"] == [] and not found["sideways"]
+    assert len(found["sizes"]) <= 5, found["sizes"]
+    page.close()
+
+
+@pytest.mark.parametrize("size", [(1440, 900), (390, 844)])
+def test_layer_marks_say_their_name_and_where_you_are(chrome, plain, size):
+    page = visit(chrome, plain, viewport={"width": size[0], "height": size[1]})
+    names = page.eval_on_selector_all("#nav a", "a => a.map(x => x.getAttribute('aria-label'))")
+    assert names[1] == "Homes, 2 of 8" and len(names) == 8
+    page.evaluate("scrollTo(0, document.querySelector('#record').offsetTop + 50)")
+    page.wait_for_selector("#nav a[href='#record'][aria-current]")
+    assert page.is_visible("#nav a[aria-current] span") and "3 of 8" in page.inner_text("#nav a[aria-current] span")
+    for i in range(page.locator("main section").count()):       # the name never covers the words beside it
+        page.evaluate("i => { const s = document.querySelectorAll('main section')[i]; scrollTo(0, s.offsetTop + (s.offsetHeight - innerHeight) * .5); }", i)
+        page.wait_for_timeout(60)
+        hit = page.evaluate("""() => { const q = document.querySelector('#nav a.on span'); if (getComputedStyle(q).visibility === 'hidden' || !q.offsetWidth) return []; const a = q.getBoundingClientRect();
+          return [...document.querySelectorAll('.cap p,.cap h1,.cap h2,.cap li,.cap small,.cap .go')].filter(e => { const b = e.getBoundingClientRect(); return b.width && a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top; }).map(e => e.textContent.slice(0, 30)); }""")
+        assert hit == [], (i, hit)
+    page.close()
+
+
+def test_keyboard_can_skip_the_scroll_story(chrome, plain):
+    page = visit(chrome, plain)
+    page.keyboard.press("Tab")
+    assert page.evaluate("document.activeElement.textContent") == "Skip to the table"
+    page.keyboard.press("Enter")
+    page.wait_for_timeout(200)
+    assert page.evaluate("Math.abs(document.querySelector('#table').getBoundingClientRect().top) < 200")
+    page.close()
